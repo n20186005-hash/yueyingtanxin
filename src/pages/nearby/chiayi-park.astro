@@ -1,0 +1,138 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const title = '嘉義公園散步指南｜入口地圖、園內景點與蘭潭順遊';
+const description = '從啟明路入口認識嘉義公園：戶外開放與館舍參觀的差別、入口噴泉拍照、短程散步建議，以及接續蘭潭月影潭心的交通安排。';
+const path = '/nearby/chiayi-park/';
+const map = 'https://www.google.com/maps?cid=14992968774681621135';
+const official = 'https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000025';
+const route = 'https://www.google.com/maps/dir/?api=1&origin=23.465877,120.48071&destination=23.4833299,120.4652307&travelmode=driving';
+const imageSource = 'https://commons.wikimedia.org/wiki/File:Chiayi_Park_20240328.jpg';
+const faqs = [
+  {
+    question: '第一次去嘉義公園，導航要設在哪裡？',
+    answer: '可用嘉義市東區啟明路264號作為定位起點。這是官方景點資料與 Google 地圖相符的公園地址；先走到入口辨認現場導覽，再依想去的館舍選動線。若要直接到射日塔或史蹟資料館，應另外選該館地點，不能把公園地址當成每座館舍的門口。',
+  },
+  {
+    question: '嘉義公園24小時開放，晚上也能進館嗎？',
+    answer: '戶外園區與館舍要分開安排。2026年12月8日核對的官方觀光資料及 Google 地圖均列公園24小時開放；這不包含射日塔、史蹟資料館等室內設施的營業承諾。想看展或登塔，先確認各館當日公告；只想散步拍入口景觀，則可選白天光線充足時到訪。',
+  },
+  {
+    question: '時間不多，應該看整座公園還是選一個重點？',
+    answer: '建議選一個主題。短停可由啟明路定位點進園，看入口噴泉與林蔭景觀後原路回程；對歷史有興趣，再以史蹟資料館或園內碑刻為重點；想登高則把射日塔單獨列入行程。這是編輯的取捨建議，不是有標線的固定導覽路線，也不預設每座設施都開放。',
+  },
+  {
+    question: '嘉義公園、射日塔與史蹟資料館是同一個景點嗎？',
+    answer: '嘉義公園是整個戶外園區，射日塔與史蹟資料館是園內不同設施。官方園區介紹也列有孔廟及多座紀念碑。因此逛公園與入館、登塔是不同的參觀選擇；規劃時分別查館舍的開放、入場與預約規則，不要把一個地點的資訊套用到全部園區。',
+  },
+  {
+    question: '不登塔，也有適合拍照的位置嗎？',
+    answer: '可以從公園入口噴泉開始。本文實景照片呈現圓形水景、兩側植栽及向內延伸的步道，適合先拍一張交代公園環境的廣角畫面，再走近觀察樹蔭與建築細節。拍攝時留出通行空間；照片拍於2024年3月，不能據此保證當天噴泉一定運作。',
+  },
+  {
+    question: '嘉義公園可以和蘭潭月影潭心排在同一天嗎？',
+    answer: '可以把它們作為兩個獨立停留點安排。2026年12月8日 Google 地圖由月影潭心到嘉義公園的駕車查詢，顯示經小雅路約3.5公里；這是道路路線快照，反向行程、交通與停車仍需重新查詢。建議先完成白天的公園與館舍行程，再查當下路況前往蘭潭；不要把兩處當成同一座公園內的短步道。',
+  },
+];
+const breadcrumbs = [
+  { name: '蘭潭月影潭心', item: 'https://yueyingtanxin.com/' },
+  { name: '嘉義公園', item: `https://yueyingtanxin.com${path}` },
+];
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  '@id': `https://yueyingtanxin.com${path}#place`,
+  name: '嘉義公園',
+  description,
+  url: `https://yueyingtanxin.com${path}`,
+  image: 'https://yueyingtanxin.com/images/chiayi-park-20240328.jpg',
+  address: { '@type': 'PostalAddress', streetAddress: '東區啟明路264號', addressLocality: '嘉義市', addressCountry: 'TW' },
+  geo: { '@type': 'GeoCoordinates', latitude: 23.48331, longitude: 120.46519 },
+  hasMap: map,
+};
+---
+
+<Layout title={title} description={description} path={path} breadcrumbName="嘉義公園" faqs={faqs} structuredData={structuredData} breadcrumbs={breadcrumbs} socialImage="/images/chiayi-park-20240328.jpg" socialImageAlt="嘉義公園入口噴泉與林蔭步道，阿道攝影">
+  <section id="park-page" class="site-shell pt-28 pb-16 md:pt-36" aria-labelledby="page-title">
+    <nav class="breadcrumb mb-6" aria-label="所在位置"><a href="/">蘭潭月影潭心</a><span aria-hidden="true"> › </span><span>嘉義公園</span></nav>
+    <div class="eyebrow">CHIAYI PARK · 城市散步</div>
+    <h1 id="page-title" class="hero-title !text-5xl !leading-tight md:!text-6xl">嘉義公園</h1>
+    <p class="display-serif mt-5 text-2xl text-white/80 md:text-3xl">先選一段喜歡的散步</p>
+    <p class="section-copy mt-6 max-w-3xl">一邊是林蔭與水景，一邊是史蹟、展館與觀景塔。到蘭潭之前，先在嘉義公園選一個主題慢慢走，讓城市的歷史與湖畔晚風各留一段時間。</p>
+    <div class="mt-8 flex flex-wrap gap-4">
+      <a class="primary-button no-underline" href={map} target="_blank" rel="noopener noreferrer">開啟嘉義公園地圖 ↗</a>
+      <a class="secondary-button no-underline" href="#visit">安排參觀</a>
+    </div>
+    <p class="mt-5 text-sm leading-6 text-white/55">Google 地圖 4.4／5・15,737 則評價（2026-12-08 核對，外部平台快照）。</p>
+    <figure class="mt-10">
+      <img src="/images/chiayi-park-20240328.jpg" alt="嘉義公園入口圓形噴泉、棕櫚與向園內延伸的步道" width="960" height="720" fetchpriority="high" decoding="async" class="story-photo w-full rounded-3xl" />
+      <figcaption class="mt-3 text-sm leading-6 text-white/55">入口噴泉實景，2024-03-28。攝影：阿道／<a href={imageSource}>Wikimedia Commons</a>／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>；採用來源提供的縮小 JPEG，未裁切。</figcaption>
+    </figure>
+  </section>
+
+  <section id="visit" class="site-shell pb-20" aria-labelledby="visit-title">
+    <div class="eyebrow">BEFORE YOU GO</div>
+    <h2 id="visit-title" class="section-title">先分清戶外散步與館舍參觀</h2>
+    <p class="section-copy mt-6">公園適合以散步為主，想看展或登塔則多做一個查詢步驟。官方介紹將史蹟資料館、射日塔、孔廟與紀念碑列在園內；它們各自有參訪條件，不能只看「公園開放」便推定都能入內。<a href={official}>查看嘉義市政府提供的園區資料</a>。</p>
+    <div class="mt-10 grid gap-4 md:grid-cols-3">
+      <article class="info-card"><div class="info-label">第一次到訪</div><h3 class="info-value">入口與林蔭</h3><p class="mt-3 leading-7 text-white/65">以啟明路264號定位，抵達後看現場導覽。先選戶外散步，適合不想把每座館舍都排滿的行程。</p></article>
+      <article class="info-card"><div class="info-label">想認識歷史</div><h3 class="info-value">史蹟與展館</h3><p class="mt-3 leading-7 text-white/65">把一座館舍或一組碑刻當成主題。戶外觀察與室內看展分別安排，避免匆忙穿過整個園區。</p></article>
+      <article class="info-card"><div class="info-label">想看城市視野</div><h3 class="info-value">另查射日塔</h3><p class="mt-3 leading-7 text-white/65">將登塔視為獨立的參觀項目。出發前核對塔的當日開放與入場資訊，再決定是否加入。</p></article>
+    </div>
+  </section>
+
+  <section class="border-y border-white/10 bg-[#0b1f19] py-20" aria-labelledby="facts-title">
+    <div class="site-shell">
+      <div class="eyebrow">VISIT INFORMATION</div><h2 id="facts-title" class="section-title">地點與開放範圍</h2>
+      <dl class="mt-10 grid gap-4 md:grid-cols-2">
+        <div class="info-card"><dt class="info-label">定位地址</dt><dd class="mt-3 leading-7">嘉義市東區啟明路264號。<a href={map}>查看正確公園地點</a>。</dd></div>
+        <div class="info-card"><dt class="info-label">戶外開放</dt><dd class="mt-3 leading-7">官方觀光資料及地圖列24小時；館舍、觀景塔分別查詢。核對日：2026-12-08。</dd></div>
+      </dl>
+      <p class="section-copy mt-6">交通先用實際起點查地圖。若搭公共運輸，請查當日營運路線與下車站，不沿用舊觀光資料中的公車路號；自駕抵達後依現場停車標示停放，步行進園。</p>
+    </div>
+  </section>
+
+  <section class="site-shell py-20" aria-labelledby="walk-title">
+    <div class="eyebrow">A WALK OF YOUR OWN</div><h2 id="walk-title" class="section-title">以一個主題串起這次散步</h2>
+    <p class="section-copy mt-6">以下是編輯的遊覽建議，依現場開放與體力調整；不表示園方設有相同名稱的導覽線。</p>
+    <ol class="mt-8 space-y-5">
+      <li class="info-card"><h3 class="display-serif text-2xl">1・先辨認入口</h3><p class="section-copy mt-3">由地圖定位點抵達公園，確認導覽與回程方向。需要接送時，也先與同行者約定明確碰面位置。</p></li>
+      <li class="info-card"><h3 class="display-serif text-2xl">2・看水景與樹蔭</h3><p class="section-copy mt-3">入口噴泉可作為環境照片的起點，接著沿現場開放步道散步。留意地面濕滑，拍照時不佔住主要通道。</p></li>
+      <li class="info-card"><h3 class="display-serif text-2xl">3・選擇館舍或戶外歷史點</h3><p class="section-copy mt-3">有預留看展時間，再前往已確認開放的館舍；只想輕鬆走走，就保留戶外觀察。行程不必一次涵蓋全部設施。</p></li>
+    </ol>
+    <h3 class="display-serif mt-10 text-2xl">雨天與同行者的取捨</h3>
+    <p class="section-copy mt-4">本文的散步以戶外空間為主。雨天可縮短戶外停留，改以已查明開放的館舍為主；若有輪椅或推車同行，地圖雖標有無障礙入口，仍需另外確認要去的館舍及實際連接路段。</p>
+  </section>
+
+  <section class="border-y border-white/10 bg-[#10251f] py-20" aria-labelledby="lantan-title">
+    <div class="site-shell">
+      <div class="eyebrow">PARK TO LAKE</div><h2 id="lantan-title" class="section-title">從城市散步接上蘭潭湖景</h2>
+      <p class="section-copy mt-6">公園與月影潭心分屬不同停留點。地圖查詢由月影潭心往嘉義公園，經小雅路的駕車路線約3.5公里；這是2026-12-08的路線快照，不含停車與步行進園，也不作抵達時間保證。反向前往蘭潭時，重新查導航與路況。</p>
+      <div class="mt-8 flex flex-wrap gap-4"><a class="primary-button no-underline" href="/">回到月影潭心湖畔指南</a><a class="secondary-button no-underline" href={route}>查詢兩地駕車路線 ↗</a><a class="secondary-button no-underline" href="/transport/">蘭潭交通與停車</a></div>
+    </div>
+  </section>
+
+  <section id="faq" class="site-shell py-20" aria-labelledby="faq-title">
+    <div class="eyebrow">FAQ</div><h2 id="faq-title" class="section-title">嘉義公園常見問答</h2>
+    <div class="mt-10">{faqs.map((faq) => <details class="faq-item"><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</div>
+  </section>
+
+  <section class="site-shell pb-20" aria-labelledby="sources-title">
+    <h2 id="sources-title" class="display-serif text-2xl">資料來源與本頁整理</h2>
+    <p class="section-copy mt-4">蘭潭月影潭心旅遊指南編輯整理・核對日期：2026-12-08。步行取捨及行程順序為編輯建議；地址、園區資訊與地圖資料分別取自以下來源。</p>
+    <ul class="mt-5 space-y-3 text-white/70">
+      <li><a href={official}>嘉義市政府景點資料（交通部觀光署開放資料平台）</a>：地址、園區內容與戶外開放資訊。</li>
+      <li><a href={map}>Google 地圖：嘉義公園</a>：實體、地址、評分與無障礙入口標示；評分不是本站自行收集的評價。</li>
+      <li><a href={route}>Google 地圖：月影潭心至嘉義公園駕車查詢</a>：道路連接與路線快照。</li>
+      <li><a href={imageSource}>阿道：嘉義公園入口噴泉照片</a>：拍攝日期及圖像授權。</li>
+    </ul>
+    <p class="section-copy mt-8">地址：嘉義市東區啟明路264號・<a href={map}>開啟公園地圖</a>・<a href="/#nearby">回到周邊景點</a></p>
+  </section>
+</Layout>
+
+<style>
+  :global(body:has(#park-page) .nav-scroll a) {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+</style>

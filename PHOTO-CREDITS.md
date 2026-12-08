@@ -26,3 +26,12 @@
 - CC BY-SA 3.0：https://creativecommons.org/licenses/by-sa/3.0/
 
 網站頁尾保留簡要作者與授權標示。本文件不宣稱照片由本站拍攝，也不變更原作者署名。
+
+## 新增：嘉義公園（2026-12-08 核對）
+
+- 本地檔案：`chiayi-park-20240328.jpg`（960×720，Commons 原預覽檔，未裁切、未變更色彩）。
+- 內容：嘉義公園入口噴泉，拍攝日期 2024-03-28。
+- 作者：阿道。
+- 來源：https://commons.wikimedia.org/wiki/File:Chiayi_Park_20240328.jpg
+- 授權：CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/
+- 本地為 Commons 提供的縮小 JPEG；頁面保留近圖署名及來源、授權連結。原七張照片及其署名保持原狀。
