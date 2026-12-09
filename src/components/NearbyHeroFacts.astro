@@ -1,0 +1,28 @@
+---
+import type { VisitorGuide } from '../data/nearby-visitor';
+
+interface Props {
+  visitor: VisitorGuide;
+}
+
+const { visitor } = Astro.props;
+const { rating } = visitor;
+const ratingText = rating
+  ? `Google 地圖 ${rating.score.toFixed(1)}／5 · ${rating.count.toLocaleString('zh-TW')} 則評價`
+  : '查看 Google 地圖評分與評價';
+---
+
+<ul class="mt-5 flex list-none flex-wrap gap-x-6 gap-y-2 p-0 text-sm leading-6 text-white/80">
+  <li><a href="#nearby-hours-title" class="underline-offset-4">開放時間</a>　{visitor.hours}</li>
+  <li>
+    <a href="#nearby-reviews-title" class="underline-offset-4">
+      {ratingText}
+    </a>
+  </li>
+</ul>
+
+<nav class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm" aria-label="景點指南快速連結">
+  <a href="#nearby-basics-title">基本資訊</a>
+  <a href="#nearby-walk-title">遊覽路線</a>
+  <a href="#nearby-photo-tips-title">拍攝機位</a>
+</nav>

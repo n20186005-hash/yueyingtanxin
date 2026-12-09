@@ -1,13 +1,16 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { attractionMap, editorials } from '../../data/nearby-editorial';
-import NearbyAbout from '../../components/NearbyAbout.astro';
+import NearbyHeroFacts from '../../components/NearbyHeroFacts.astro';
+import NearbyTripPlanning from '../../components/NearbyTripPlanning.astro';
+import { visitorGuides } from '../../data/nearby-visitor';
 import NearbyVisitDetails from '../../components/NearbyVisitDetails.astro';
 import NearbyPhoto from '../../components/NearbyPhoto.astro';
 const path = '/nearby/beimen-old-station/';
 const title = '北門驛參觀指南｜舊木造站房地圖、新站乘車與蘭潭順遊';
 const description = '認識嘉義北門驛的紅檜站房，分清共和路舊驛與忠孝路新站的參觀、乘車需求，整理實景、地圖、建築觀察與接續蘭潭的交通安排。';
 const editorial = editorials['beimen-old-station'];
+const visitor = visitorGuides['beimen-old-station'];
 const map = attractionMap(editorial, '嘉義市東區共和路428號');
 const currentStationMap = 'https://www.google.com/maps?cid=11698476492792055442';
 const route = 'https://www.google.com/maps/dir/?api=1&origin=23.465877,120.48071&destination=23.4877124,120.4546372&travelmode=driving';
@@ -22,8 +25,9 @@ const faqs = [
   { question: '能把舊驛開放、門市營業與乘車時間當成同一張時間表嗎？', answer: '需要分開查。舊驛的古蹟參觀、現場門市服務與新站售票各有不同用途。薰衣草森林集團2026年的官方資料列有共和路428號北門驛車站店，但不能據此推定每日入內時間、低消或所有空間都可自由使用。想入內停留，先看營運單位門市資訊及現場公告；搭車則查林鐵的新站與票券通知。' },
   { question: '看紅檜木造站房，哪些細節值得先觀察？', answer: '可從門窗、外牆與屋頂的組合開始。文化資產資料記錄站房為單層木構造，使用臺灣紅檜，門窗包含不同開啟形式，外牆以雨淋板呈現。先在允許通行的位置看木格窗與立面，再依現場開放範圍決定是否入內；不要為了看構造越過圍設或進入鐵道。' },
   { question: '歷史實景照片能用來安排現在的參觀或候車嗎？', answer: '可用舊照片辨認木窗和歷史站房。木窗照片由Mk2010於2013年5月5日拍攝，早於新站啟用，請以現場告示核對室內開放與乘車動線。現場拍照以當日可開放區域為限，避開通行與工作空間；搭車仍使用票券指定的地點。' },
-  { question: '北門驛和月影潭心能安排在同一天嗎？', answer: '可以分成市區木造建築與蘭潭湖畔兩個停留點。2026年12月8日地圖由月影潭心到北門驛的駕車查詢，顯示經小雅路、新生路約4.7公里。這是單向道路快照，不含停車、進站與參觀時間；反向行程重新查導航。先完成需要配合營業的市區項目，再決定蘭潭停留，較容易保留彈性。' },
+  { question: '北門驛和月影潭心能安排在同一天嗎？', answer: '可以分成市區木造建築與蘭潭湖畔兩個停留點。2026年12月8日地圖由月影潭心到北門驛的駕車查詢，顯示經小雅路、新生路約4.7公里。建議先完成舊驛與林業聚落的白天行程，再用所在地查往蘭潭的路線，留一段傍晚給湖邊。' },
   editorial.faq,
+  ...visitor.faqs,
 ];
 const structuredData = { '@context':'https://schema.org', '@type':'TouristAttraction', '@id':`https://yueyingtanxin.com${path}#place`, name:'北門驛', description, url:`https://yueyingtanxin.com${path}`, image:'https://yueyingtanxin.com/images/beimen-old-station-2013.jpg', address:{'@type':'PostalAddress',streetAddress:'東區共和路428號',addressLocality:'嘉義市',addressCountry:'TW'},geo:{'@type':'GeoCoordinates',latitude:23.4877124,longitude:120.4546372},hasMap:map };
 const breadcrumbs = [{name:'蘭潭月影潭心',item:'https://yueyingtanxin.com/'},{name:'北門驛',item:`https://yueyingtanxin.com${path}`}];
@@ -31,15 +35,14 @@ const breadcrumbs = [{name:'蘭潭月影潭心',item:'https://yueyingtanxin.com/
 <Layout title={title} description={description} path={path} faqs={faqs} breadcrumbName="北門驛" breadcrumbs={breadcrumbs} structuredData={structuredData} socialImage="/images/beimen-old-station-2013.jpg" socialImageAlt="北門舊驛的木造窗框，Mk2010攝影，2013年">
   <section id="beimen-page" class="site-shell pt-28 pb-16 md:pt-36" aria-labelledby="page-title">
     <nav class="breadcrumb mb-6" aria-label="所在位置"><a href="/">蘭潭月影潭心</a> › 北門驛</nav>
-    <div class="eyebrow">BEIMEN OLD STATION · 木造古蹟</div>
+    <div class="eyebrow">木造古蹟</div>
     <h1 id="page-title" class="hero-title !text-5xl !leading-tight md:!text-6xl">北門驛</h1>
     <p class="display-serif mt-5 text-2xl text-white/80">在木格窗前，讀一段嘉義林業史</p>
     <p class="section-copy mt-6 max-w-3xl">參觀北門驛，先把「看舊站房」與「到新站搭火車」分清楚。這裡的木造建築值得慢慢觀察，而乘車入口與售票資訊則另有實際位置。</p>
+    <NearbyHeroFacts {visitor} />
     <div class="mt-8 flex flex-wrap gap-4"><a class="primary-button no-underline" href={map}>北門舊驛地圖 ↗</a><a class="secondary-button no-underline" href={manager}>查現役北門車站</a></div>
-    <p class="mt-5 text-sm leading-6 text-white/55">Google 地圖「北門驛」4.3／5・74則評價，2026-12-08核對；不是新站的評分。</p>
   </section>
-  <NearbyAbout name="北門驛" {editorial} />
-  <NearbyVisitDetails {editorial} />
+  <NearbyVisitDetails name="北門驛" {editorial} {visitor} />
   <section class="site-shell py-14 md:py-20" aria-labelledby="nearby-photos-title">
     <h2 id="nearby-photos-title" class="display-serif text-3xl">實景照片</h2>
     <div class:list={['mt-6 grid gap-8', { 'md:grid-cols-2': editorial.extraPhotos?.length }]}>
@@ -48,19 +51,20 @@ const breadcrumbs = [{name:'蘭潭月影潭心',item:'https://yueyingtanxin.com/
     </div>
   </section>
   <section class="site-shell pb-20" aria-labelledby="arrival-title">
-    <div class="eyebrow">CHOOSE THE RIGHT PLACE</div><h2 id="arrival-title" class="section-title">先選對到訪目的</h2>
+    <div class="eyebrow">選擇入口</div><h2 id="arrival-title" class="section-title">先選對到訪目的</h2>
     <div class="mt-10 grid gap-4 md:grid-cols-2">
       <article class="info-card"><div class="info-label">古蹟參觀</div><h3 class="info-value">共和路428號</h3><p class="section-copy mt-3">本文的北門驛是木造舊站房。地圖實體與文化資產資料可交叉定位，先看立面，再依現場開放範圍安排停留。</p></article>
       <article class="info-card"><div class="info-label">搭乘林鐵</div><h3 class="info-value">忠孝路306號</h3><p class="section-copy mt-3">管理處列新北門車站在此營運，售票服務08:00–17:00。發車時間、主題列車報到與停靠安排，使用各自票券及當日公告。<a href={currentStationMap}>開啟忠孝路新站售票地圖 ↗</a>・<a href={contact}>查管理處聯絡資訊</a>。</p></article>
     </div>
   </section>
-  <section class="site-shell py-20" aria-labelledby="planning-title"><div class="eyebrow">PLAN YOUR VISIT</div><h2 id="planning-title" class="section-title">營業、參觀與乘車分開查</h2>
+  <section class="site-shell py-20" aria-labelledby="planning-title"><div class="eyebrow">行前規劃</div><h2 id="planning-title" class="section-title">營業、參觀與乘車分開查</h2>
     <p class="section-copy mt-6">薰衣草森林集團的2026官方資料列有共和路428號的北門驛車站店。要安排門市停留，可查<a href={operator}>營運單位門市資訊</a>及現場公告；不要把新站售票時間當作古蹟內部或店家的營業時間。如以入內用餐為主，請在出發前確認門市當日營業與消費規則。</p>
     <p class="section-copy mt-5">林鐵管理處列出的周邊景點包括檜意森活村、車庫園區、製材所等。選定下一處後，分別確認入口與當日開放，不以歷史上的林業聚落範圍推定所有設施都能直接穿行。</p>
     <div class="mt-8 flex flex-wrap gap-4"><a class="secondary-button no-underline" href="https://www.lavenderforest.com.tw/files/shares/20260511.pdf">查營運品牌資料 ↗</a><a class="secondary-button no-underline" href={manager}>查林鐵新站與周邊資料 ↗</a></div>
   </section>
-  <section class="border-y border-white/10 bg-[#10251f] py-20" aria-labelledby="lake-title"><div class="site-shell"><div class="eyebrow">CITY TO LAKE</div><h2 id="lake-title" class="section-title">接續月影潭心的湖畔散步</h2><p class="section-copy mt-6">將需要配合營業的市區項目先完成，再依體力與當日交通前往蘭潭。2026-12-08由月影潭心往北門驛的駕車查詢，經小雅路、新生路約4.7公里；這是單向路線快照，不含停車與參觀，反向行程請重查導航。</p><div class="mt-8 flex flex-wrap gap-4"><a class="primary-button no-underline" href="/">月影潭心湖畔指南</a><a class="secondary-button no-underline" href={route}>查兩地道路路線 ↗</a><a class="secondary-button no-underline" href="/nearby/chiayi-park/">另一站：嘉義公園</a></div></div></section>
-  <section id="faq" class="site-shell py-20" aria-labelledby="faq-title"><div class="eyebrow">FAQ</div><h2 id="faq-title" class="section-title">北門驛常見問答</h2><div class="mt-10">{faqs.map(faq=><details class="faq-item"><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</div></section>
+  <section class="border-y border-white/10 bg-[#10251f] py-20" aria-labelledby="lake-title"><div class="site-shell"><div class="eyebrow">從市區到蘭潭</div><h2 id="lake-title" class="section-title">接續月影潭心的湖畔散步</h2><p class="section-copy mt-6">將需要配合營業的市區項目先完成，再依體力與當日交通前往蘭潭。2026-12-08由月影潭心往北門驛的駕車查詢，經小雅路、新生路約4.7公里；從舊驛前往蘭潭時，按當下的位置選出發路線並預留停車時間。</p><div class="mt-8 flex flex-wrap gap-4"><a class="primary-button no-underline" href="/">月影潭心湖畔指南</a><a class="secondary-button no-underline" href={route}>查兩地道路路線 ↗</a><a class="secondary-button no-underline" href="/nearby/chiayi-park/">另一站：嘉義公園</a></div></div></section>
+  <NearbyTripPlanning name="北門驛" {visitor} {map} alternateMaps={[{ label: "忠孝路現役北門車站", url: currentStationMap }]} />
+  <section id="faq" class="site-shell py-20" aria-labelledby="faq-title"><div class="eyebrow">遊覽問答</div><h2 id="faq-title" class="section-title">北門驛常見問答</h2><div class="mt-10">{faqs.map(faq=><details class="faq-item"><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</div></section>
   <section class="site-shell pb-20" aria-labelledby="sources-title"><h2 id="sources-title" class="display-serif text-2xl">資料來源與本頁整理</h2><p class="section-copy mt-4">蘭潭月影潭心旅遊指南編輯整理・2026-12-08核對。步行觀察順序為編輯建議；歷史影像與現行乘車資訊分開使用。</p><ul class="mt-5 space-y-3 text-white/70"><li><a href={manager}>林鐵管理處：北門車站</a>、<a href={contact}>聯絡及交通資訊</a>：新站地址、營運調整及售票服務。</li><li><a href={heritage}>文化部：阿里山鐵路北門驛</a>：古蹟身分與建築細節。</li><li><a href="https://www.lavenderforest.com.tw/files/shares/20260511.pdf">薰衣草森林集團官方資料</a>、<a href={operator}>門市資訊</a>：品牌據點，非舊站固定入場時刻表。</li><li><a href={map}>Google 地圖：北門驛</a>、<a href={route}>月影潭心至舊驛駕車查詢</a>：地點、外部評價及路線快照。</li><li><a href={source}>Mk2010：北門驛照片</a>：拍攝日期、作者與授權。</li></ul><p class="section-copy mt-8">舊驛定位：共和路428號・<a href={map}>開地圖</a>・<a href="/#nearby">回到周邊景點</a></p></section>
 </Layout>
 <style>

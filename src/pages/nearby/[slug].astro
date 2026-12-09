@@ -2,7 +2,9 @@
 import Layout from '../../layouts/Layout.astro';
 import guides from '../../data/nearby-guides.json';
 import { attractionMap, editorials } from '../../data/nearby-editorial';
-import NearbyAbout from '../../components/NearbyAbout.astro';
+import NearbyHeroFacts from '../../components/NearbyHeroFacts.astro';
+import NearbyTripPlanning from '../../components/NearbyTripPlanning.astro';
+import { visitorGuides } from '../../data/nearby-visitor';
 import NearbyVisitDetails from '../../components/NearbyVisitDetails.astro';
 import NearbyPhoto from '../../components/NearbyPhoto.astro';
 
@@ -14,8 +16,9 @@ const { guide } = Astro.props;
 const path = `/nearby/${guide.slug}/`;
 const title = `${guide.name}參觀指南｜${guide.focus}`;
 const editorial = editorials[guide.slug];
+const visitor = visitorGuides[guide.slug];
 const map = attractionMap(editorial, guide.address);
-const faqs = [...guide.faqs, editorial.faq];
+const faqs = [...guide.faqs, editorial.faq, ...visitor.faqs];
 const photos = [guide.photo, ...(editorial.extraPhotos ?? [])];
 const description = editorial.history;
 const structuredData = {
@@ -42,30 +45,25 @@ const breadcrumbs = [
     <h1 id="place-title" class="section-title">{guide.name}</h1>
     <p class="display-serif mt-5 text-2xl text-white/80">{guide.focus}</p>
     <p class="section-copy mt-4">{guide.address}</p>
+    <NearbyHeroFacts {visitor} />
     <div class="mt-6 flex flex-wrap gap-4">
       <a class="primary-button no-underline" href={map}>開啟{guide.name}地圖 ↗</a>
       <a class="secondary-button no-underline" href="#visit">入口與參觀問答</a>
     </div>
-    {guide.alternateMaps?.length && (
+    {!!guide.alternateMaps?.length && (
       <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm">
         {guide.alternateMaps.map(({ label, url }) => <li><a href={url}>{label} ↗</a></li>)}
       </ul>
     )}
   </section>
-  <NearbyAbout name={guide.name} {editorial} />
-  {guide.visit && (
-    <section class="site-shell pt-8" aria-labelledby="notice-title">
-      <h2 id="notice-title" class="display-serif text-2xl">行前資訊</h2>
-      <p class="section-copy mt-4">{guide.visit}</p>
-    </section>
-  )}
-  <NearbyVisitDetails {editorial} />
+  <NearbyVisitDetails name={guide.name} {editorial} {visitor} notice={guide.visit} />
   <section class="site-shell py-14 md:py-20" aria-labelledby="nearby-photos-title">
     <h2 id="nearby-photos-title" class="display-serif text-3xl">實景照片</h2>
     <div class:list={['mt-6 grid gap-8', { 'md:grid-cols-2': photos.length > 1 }]}>
       {photos.map((photo) => <NearbyPhoto {photo} />)}
     </div>
   </section>
+  <NearbyTripPlanning name={guide.name} {visitor} {map} alternateMaps={guide.alternateMaps} />
   <section id="visit" class="site-shell pb-20" aria-labelledby="faq-title">
     <h2 id="faq-title" class="section-title">參觀問答</h2>
     <div class="mt-6">

@@ -1,0 +1,57 @@
+---
+import type { VisitorGuide } from '../data/nearby-visitor';
+
+interface Props {
+  name: string;
+  visitor: VisitorGuide;
+  map: string;
+  alternateMaps?: { label: string; url: string }[];
+}
+
+const { name, visitor, map, alternateMaps } = Astro.props;
+const directions = new URL('https://www.google.com/maps/dir/');
+const place = new URL(map).searchParams;
+directions.searchParams.set('api', '1');
+directions.searchParams.set('destination', place.get('query') ?? visitor.address);
+const placeId = place.get('query_place_id');
+if (placeId) directions.searchParams.set('destination_place_id', placeId);
+---
+
+<section class="site-shell pb-14 md:pb-20" aria-labelledby="nearby-stay-title">
+  <div class="grid gap-4 md:grid-cols-2">
+    <div class="info-card">
+      <h2 id="nearby-stay-title" class="display-serif text-2xl">住宿建議</h2>
+      <p class="section-copy mt-3">{visitor.stay}</p>
+      <a class="mt-4 inline-block text-sm" href="https://www.taiwanstay.net.tw/">查交通部觀光署合法旅宿 ↗</a>
+    </div>
+    <div class="info-card">
+      <h2 id="nearby-reviews-title" class="display-serif scroll-mt-28 text-2xl">遊客評價</h2>
+      {visitor.rating && (
+        <p class="mt-3">
+          Google 地圖 {visitor.rating.score.toFixed(1)}／5，{visitor.rating.count.toLocaleString('zh-TW')} 則評價
+          <span class="block text-sm text-white/75">評分快照 <time datetime={visitor.rating.date}>{visitor.rating.date}</time></span>
+        </p>
+      )}
+      <p class="section-copy mt-3">{visitor.review}</p>
+      <a class="mt-4 inline-block text-sm" href={visitor.reviewUrl}>看{name}的最新 Google 地圖評價 ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="border-y border-white/10 bg-[#10251f] py-12 md:py-16" aria-labelledby="nearby-map-title">
+  <div class="site-shell">
+    <h2 id="nearby-map-title" class="display-serif scroll-mt-28 text-3xl md:text-4xl">交通指南與地圖</h2>
+    <p class="section-copy mt-4"><strong class="text-white">地址</strong>　{visitor.address}</p>
+    <p class="section-copy mt-3 max-w-3xl">{visitor.entry}</p>
+    <a class="mt-3 inline-block text-sm" href={visitor.entrySource.url}>{visitor.entrySource.label} ↗</a>
+    <div class="mt-6 flex flex-wrap gap-4">
+      <a class="primary-button no-underline" href={map}>開啟{name}地圖 ↗</a>
+      <a class="secondary-button no-underline" href={directions.href}>從我的位置規劃路線 ↗</a>
+    </div>
+    {alternateMaps?.length ? (
+      <ul class="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+        {alternateMaps.map(({ label, url }) => <li><a href={url}>{label} ↗</a></li>)}
+      </ul>
+    ) : null}
+  </div>
+</section>
