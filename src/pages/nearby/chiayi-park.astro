@@ -1,10 +1,15 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { attractionMap, editorials } from '../../data/nearby-editorial';
+import NearbyAbout from '../../components/NearbyAbout.astro';
+import NearbyVisitDetails from '../../components/NearbyVisitDetails.astro';
+import NearbyPhoto from '../../components/NearbyPhoto.astro';
 
 const title = '嘉義公園散步指南｜入口地圖、園內景點與蘭潭順遊';
 const description = '從啟明路入口認識嘉義公園：戶外開放與館舍參觀的差別、入口噴泉拍照、短程散步建議，以及接續蘭潭月影潭心的交通安排。';
 const path = '/nearby/chiayi-park/';
-const map = 'https://www.google.com/maps?cid=14992968774681621135';
+const editorial = editorials['chiayi-park'];
+const map = attractionMap(editorial, '嘉義市東區啟明路264號');
 const official = 'https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000025';
 const route = 'https://www.google.com/maps/dir/?api=1&origin=23.465877,120.48071&destination=23.4833299,120.4652307&travelmode=driving';
 const imageSource = 'https://commons.wikimedia.org/wiki/File:Chiayi_Park_20240328.jpg';
@@ -33,6 +38,7 @@ const faqs = [
     question: '嘉義公園可以和蘭潭月影潭心排在同一天嗎？',
     answer: '可以把它們作為兩個獨立停留點安排。2026年12月8日 Google 地圖由月影潭心到嘉義公園的駕車查詢，顯示經小雅路約3.5公里；這是道路路線快照，反向行程、交通與停車仍需重新查詢。建議先完成白天的公園與館舍行程，再查當下路況前往蘭潭；不要把兩處當成同一座公園內的短步道。',
   },
+  editorial.faq,
 ];
 const breadcrumbs = [
   { name: '蘭潭月影潭心', item: 'https://yueyingtanxin.com/' },
@@ -64,10 +70,18 @@ const structuredData = {
       <a class="secondary-button no-underline" href="#visit">安排參觀</a>
     </div>
     <p class="mt-5 text-sm leading-6 text-white/55">Google 地圖 4.4／5・15,737 則評價（2026-12-08 核對，外部平台快照）。</p>
-    <figure class="mt-10">
+  </section>
+  <NearbyAbout name="嘉義公園" {editorial} />
+  <NearbyVisitDetails {editorial} />
+  <section class="site-shell py-14 md:py-20" aria-labelledby="nearby-photos-title">
+    <h2 id="nearby-photos-title" class="display-serif text-3xl">實景照片</h2>
+    <div class:list={['mt-6 grid gap-8', { 'md:grid-cols-2': editorial.extraPhotos?.length }]}>
+      <figure>
       <img src="/images/chiayi-park-20240328.jpg" alt="嘉義公園入口圓形噴泉、棕櫚與向園內延伸的步道" width="960" height="720" fetchpriority="high" decoding="async" class="story-photo w-full rounded-3xl" />
       <figcaption class="mt-3 text-sm leading-6 text-white/55">入口噴泉實景，2024-03-28。攝影：阿道／<a href={imageSource}>Wikimedia Commons</a>／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>；採用來源提供的縮小 JPEG，未裁切。</figcaption>
     </figure>
+      {editorial.extraPhotos?.map((photo) => <NearbyPhoto {photo} />)}
+    </div>
   </section>
 
   <section id="visit" class="site-shell pb-20" aria-labelledby="visit-title">
@@ -90,18 +104,6 @@ const structuredData = {
       </dl>
       <p class="section-copy mt-6">交通先用實際起點查地圖。若搭公共運輸，請查當日營運路線與下車站，不沿用舊觀光資料中的公車路號；自駕抵達後依現場停車標示停放，步行進園。</p>
     </div>
-  </section>
-
-  <section class="site-shell py-20" aria-labelledby="walk-title">
-    <div class="eyebrow">A WALK OF YOUR OWN</div><h2 id="walk-title" class="section-title">以一個主題串起這次散步</h2>
-    <p class="section-copy mt-6">以下是編輯的遊覽建議，依現場開放與體力調整；不表示園方設有相同名稱的導覽線。</p>
-    <ol class="mt-8 space-y-5">
-      <li class="info-card"><h3 class="display-serif text-2xl">1・先辨認入口</h3><p class="section-copy mt-3">由地圖定位點抵達公園，確認導覽與回程方向。需要接送時，也先與同行者約定明確碰面位置。</p></li>
-      <li class="info-card"><h3 class="display-serif text-2xl">2・看水景與樹蔭</h3><p class="section-copy mt-3">入口噴泉可作為環境照片的起點，接著沿現場開放步道散步。留意地面濕滑，拍照時不佔住主要通道。</p></li>
-      <li class="info-card"><h3 class="display-serif text-2xl">3・選擇館舍或戶外歷史點</h3><p class="section-copy mt-3">有預留看展時間，再前往已確認開放的館舍；只想輕鬆走走，就保留戶外觀察。行程不必一次涵蓋全部設施。</p></li>
-    </ol>
-    <h3 class="display-serif mt-10 text-2xl">雨天與同行者的取捨</h3>
-    <p class="section-copy mt-4">本文的散步以戶外空間為主。雨天可縮短戶外停留，改以已查明開放的館舍為主；若有輪椅或推車同行，地圖雖標有無障礙入口，仍需另外確認要去的館舍及實際連接路段。</p>
   </section>
 
   <section class="border-y border-white/10 bg-[#10251f] py-20" aria-labelledby="lantan-title">

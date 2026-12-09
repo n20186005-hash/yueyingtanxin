@@ -1,0 +1,20 @@
+---
+import type { Editorial } from '../data/nearby-editorial';
+
+interface Props {
+  name: string;
+  editorial: Editorial;
+}
+
+const { name, editorial } = Astro.props;
+---
+
+<section class="border-y border-white/10 bg-[#10251f] py-12 md:py-16" aria-labelledby="nearby-about-title">
+  <div class="site-shell">
+    <h2 id="nearby-about-title" class="display-serif text-3xl md:text-4xl">關於{name}</h2>
+    <p class="section-copy mt-4 max-w-3xl">{editorial.management}</p>
+    <a class="mt-4 inline-block text-sm underline underline-offset-4" href={editorial.managementSource.url}>
+      {editorial.managementSource.label} ↗
+    </a>
+  </div>
+</section>

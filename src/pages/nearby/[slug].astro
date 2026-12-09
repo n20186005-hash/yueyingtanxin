@@ -1,6 +1,10 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import guides from '../../data/nearby-guides.json';
+import { attractionMap, editorials } from '../../data/nearby-editorial';
+import NearbyAbout from '../../components/NearbyAbout.astro';
+import NearbyVisitDetails from '../../components/NearbyVisitDetails.astro';
+import NearbyPhoto from '../../components/NearbyPhoto.astro';
 
 export function getStaticPaths() {
   return guides.map((guide) => ({ params: { slug: guide.slug }, props: { guide } }));
@@ -9,16 +13,20 @@ export function getStaticPaths() {
 const { guide } = Astro.props;
 const path = `/nearby/${guide.slug}/`;
 const title = `${guide.name}參觀指南｜${guide.focus}`;
-const description = guide.faqs[1].answer;
+const editorial = editorials[guide.slug];
+const map = attractionMap(editorial, guide.address);
+const faqs = [...guide.faqs, editorial.faq];
+const photos = [guide.photo, ...(editorial.extraPhotos ?? [])];
+const description = editorial.history;
 const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'TouristAttraction',
   name: guide.name,
   url: `https://yueyingtanxin.com${path}`,
-  image: `https://yueyingtanxin.com${guide.photo.path}`,
+  image: photos.map((photo) => `https://yueyingtanxin.com${photo.path}`),
   address: guide.address,
-  geo: { '@type': 'GeoCoordinates', latitude: guide.latitude, longitude: guide.longitude },
-  hasMap: guide.map,
+  geo: { '@type': 'GeoCoordinates', latitude: editorial.map.latitude, longitude: editorial.map.longitude },
+  hasMap: map,
 };
 const breadcrumbs = [
   { name: '蘭潭月影潭心', item: 'https://yueyingtanxin.com/' },
@@ -27,7 +35,7 @@ const breadcrumbs = [
 ];
 ---
 
-<Layout {title} {description} {path} {breadcrumbs} {structuredData} faqs={guide.faqs}
+<Layout {title} {description} {path} {breadcrumbs} {structuredData} {faqs}
   socialImage={guide.photo.path} socialImageAlt={guide.photo.alt}>
   <section class="site-shell pt-28 pb-14 md:pt-36" aria-labelledby="place-title">
     <nav class="breadcrumb mb-6" aria-label="所在位置"><a href="/">蘭潭月影潭心</a> › <a href="/nearby/">周邊景點</a> › {guide.name}</nav>
@@ -35,7 +43,7 @@ const breadcrumbs = [
     <p class="display-serif mt-5 text-2xl text-white/80">{guide.focus}</p>
     <p class="section-copy mt-4">{guide.address}</p>
     <div class="mt-6 flex flex-wrap gap-4">
-      <a class="primary-button no-underline" href={guide.map}>Google 地圖景點 ↗</a>
+      <a class="primary-button no-underline" href={map}>開啟{guide.name}地圖 ↗</a>
       <a class="secondary-button no-underline" href="#visit">入口與參觀問答</a>
     </div>
     {guide.alternateMaps?.length && (
@@ -43,25 +51,25 @@ const breadcrumbs = [
         {guide.alternateMaps.map(({ label, url }) => <li><a href={url}>{label} ↗</a></li>)}
       </ul>
     )}
-    <figure class="mt-10">
-      <img class="w-full max-h-[34rem] rounded-3xl bg-white/5 object-contain" src={guide.photo.path} alt={guide.photo.alt}
-        width={guide.photo.width} height={guide.photo.height} decoding="async" />
-      <figcaption class="mt-3 text-sm leading-6 text-white/70">
-        {guide.photo.alt}。{guide.photo.credit}／<a href={guide.photo.source}>照片來源</a>／<a href={guide.photo.licenseURL}>{guide.photo.license}</a>。
-        使用來源提供的影像檔，未另行裁切。
-      </figcaption>
-    </figure>
   </section>
+  <NearbyAbout name={guide.name} {editorial} />
   {guide.visit && (
-    <section class="site-shell pb-12" aria-labelledby="notice-title">
-      <h2 id="notice-title" class="section-title">行前資訊</h2>
+    <section class="site-shell pt-8" aria-labelledby="notice-title">
+      <h2 id="notice-title" class="display-serif text-2xl">行前資訊</h2>
       <p class="section-copy mt-4">{guide.visit}</p>
     </section>
   )}
+  <NearbyVisitDetails {editorial} />
+  <section class="site-shell py-14 md:py-20" aria-labelledby="nearby-photos-title">
+    <h2 id="nearby-photos-title" class="display-serif text-3xl">實景照片</h2>
+    <div class:list={['mt-6 grid gap-8', { 'md:grid-cols-2': photos.length > 1 }]}>
+      {photos.map((photo) => <NearbyPhoto {photo} />)}
+    </div>
+  </section>
   <section id="visit" class="site-shell pb-20" aria-labelledby="faq-title">
     <h2 id="faq-title" class="section-title">參觀問答</h2>
     <div class="mt-6">
-      {guide.faqs.map(({ question, answer }) => (
+      {faqs.map(({ question, answer }) => (
         <details class="faq-item"><summary>{question}</summary><p>{answer}</p></details>
       ))}
     </div>

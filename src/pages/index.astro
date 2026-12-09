@@ -15,6 +15,43 @@ const ratingCount = 4194;
 const ratingSynced = '2026 年 10 月';
 const nearbyLandmark1 = '蘭潭音樂噴泉';
 const nearbyLandmark2 = '檜意森活村';
+const nearbyTrips = [
+  {
+    title: '湖邊散步接山徑',
+    description: '先看湖岸，再依路況和體力選山徑或平路。步道和水景各有不同的到訪點。',
+    places: [
+      { href: '/nearby/lantan-backhill-trail/', label: '蘭潭後山步道' },
+      { href: '/nearby/mituo-moon-bridge/', label: '彌陀映月橋' },
+    ],
+  },
+  {
+    title: '公園、館舍與登塔',
+    description: '從啟明路進嘉義公園，館舍和觀景塔各自核對入場時間。',
+    places: [
+      { href: '/nearby/chiayi-park/', label: '嘉義公園' },
+      { href: '/nearby/chiayi-historical-relics-museum/', label: '嘉義市史蹟資料館' },
+      { href: '/nearby/sun-shooting-tower/', label: '射日塔' },
+    ],
+  },
+  {
+    title: '從木造官舍走到舊驛',
+    description: '在林森路一帶看木造街廓和林鐵史。看舊站房和搭車請選不同入口。',
+    places: [
+      { href: '/nearby/hinoki-village/', label: '檜意森活村' },
+      { href: '/nearby/beimen-old-station/', label: '北門驛' },
+      { href: '/nearby/alishan-railway-garage-park/', label: '林鐵車庫園區' },
+    ],
+  },
+  {
+    title: '市場、廟埕與夜市',
+    description: '早上先看市場，循人行道到城隍廟。留到傍晚可把晚餐排在文化路。',
+    places: [
+      { href: '/nearby/chiayi-east-market/', label: '東市場' },
+      { href: '/nearby/chiayi-city-god-temple/', label: '嘉義城隍廟' },
+      { href: '/nearby/wenhua-road-night-market/', label: '文化路夜市' },
+    ],
+  },
+];
 
 const faqs = [
   {
@@ -550,19 +587,20 @@ const gallery = [
   </section>
 
   <section id="nearby" class="site-shell py-24 md:py-32" aria-labelledby="nearby-title">
-    <div class="grid gap-12 lg:grid-cols-[0.75fr_1.25fr]">
-      <div>
-        <div class="eyebrow">AROUND LANTAN</div>
-        <h2 id="nearby-title" class="section-title">月影潭心周邊地標與景點</h2>
-        <p class="section-copy mt-6">不要把月影潭心當成孤立打卡點。它更適合成為嘉義東側自然與城市文化路線的最後一站，周邊包含{nearbyLandmark1}與{nearbyLandmark2}等可串聯的地標。</p>
-      </div>
-      <div class="grid gap-4 sm:grid-cols-2">
-        <article class="info-card"><div class="info-label">湖畔</div><h3 class="info-value">蘭潭音樂噴泉</h3><p class="mt-3 leading-7 text-white/60">與月影潭心相鄰，適合在同一時段等候夜間水景；場次先查官方公告。</p></article>
-        <article class="info-card"><div class="info-label">自然</div><h3 class="info-value">蘭潭後山步道</h3><p class="mt-3 leading-7 text-white/60">林蔭、坡道與城市近郊視野兼具，建議白天前往並準備飲水。</p></article>
-        <article class="info-card"><div class="info-label">城市綠地</div><h3 class="info-value"><a href="/nearby/chiayi-park/" class="underline decoration-white/25 underline-offset-4">嘉義公園・射日塔</a></h3><p class="mt-3 leading-7 text-white/60">可先逛嘉義公園，再向東前往蘭潭，將城市歷史與湖景排在一起。</p></article>
-        <article class="info-card"><div class="info-label">木造街區</div><h3 class="info-value">檜意森活村</h3><p class="mt-3 leading-7 text-white/60">適合上午或午後拍木造建築，傍晚再移動到月影潭心看點燈。</p></article>
-      </div>
+    <h2 id="nearby-title" class="section-title">月影潭心周邊遊覽</h2>
+    <p class="section-copy mt-5 max-w-3xl">依想走的地形和時段選一組景點，出發前先看入口與步行動線。</p>
+    <div class="mt-10 grid gap-4 sm:grid-cols-2">
+      {nearbyTrips.map(({ title, description, places }) => (
+        <article class="info-card">
+          <h3 class="info-value">{title}</h3>
+          <p class="mt-3 leading-7 text-white/65">{description}</p>
+          <ul class="relative z-10 mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            {places.map(({ href, label }) => <li><a class="underline underline-offset-4" href={href}>{label} ↗</a></li>)}
+          </ul>
+        </article>
+      ))}
     </div>
+    <a class="secondary-button mt-8 inline-flex no-underline" href="/nearby/">查看全部周邊景點 ↗</a>
   </section>
 
   <section id="guides" class="border-y border-white/10 bg-[#10251f] py-24 md:py-32" aria-labelledby="guides-title">

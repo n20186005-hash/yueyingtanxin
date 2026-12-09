@@ -74,3 +74,36 @@
 - /images/nearby/chiayi-central-fountain.jpg · Malcolm Koo（Mk2010） · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:A_statue_of_former_Kano_pitcher_Wu_Ming-chieh_at_the_Central_Fountain_of_Chiayi_City_%28Taiwan%29.jpg
 - /images/nearby/chiayi-water-meter-house.jpg · Pbdragonwang · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E6%B0%B4%E6%BA%90%E5%9C%B0%E6%B0%B4%E9%8C%B6%E5%AE%A4.JPG
 - /images/nearby/chiayi-228-memorial-park.jpg · Malcolm Koo（Mk2010） · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:228_Memorial_Park%2C_Chiayi_City_%28Taiwan%29.jpg
+
+## 周邊遊覽補充照片
+
+- /images/nearby/jiuhua-dizang-temple-detail.jpg · Outlookxp · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E8%8F%AF%E5%B1%B1%E5%9C%B0%E8%97%8F%E5%BA%B5%E8%8F%A9%E6%8F%90%E6%A8%93%E8%88%87%E7%89%8C%E6%A8%93.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-red-hair-well-detail.jpg · Guan Zhen Chen · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%B8%82%E5%A0%B4_%E7%B4%85%E6%AF%9B%E4%BA%95.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/hinoki-village-detail.jpg · Pbdragonwang · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E6%AA%9C%E6%84%8F%E6%A3%AE%E6%B4%BB%E6%9D%91.JPG · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/alishan-railway-garage-park-detail.jpg · billy1125 · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Railway_engine_turntable_at_Peimen_Depot.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-municipal-museum-detail.jpg · Zywang114072 · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8.JPG · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/sun-shooting-tower-detail.jpg · Chang660614 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%85%AC%E5%9C%92%E5%B0%84%E6%97%A5%E5%A1%94.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-arboretum-detail.jpg · Malcolm Koo（Mk2010） · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Shanzihding_Botanical_Garden_ecology_pond%2C_Chiayi_City_%28Taiwan%29.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-chung-cheng-park-detail.jpg · A16898 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Chiayi_City_Chung_Cheng_Park_DSCN0603.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-central-fountain-detail.jpg · Felix Filnkoessl · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:2017-08-09_Central_Fountain%2C_Chiayi_City.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/wenhua-road-night-market-detail.jpg · Malcolm Koo（Mk2010） · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Wenhua_Road_Night_Market%2C_Chiayi_%28Taiwan%29.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-cultural-creative-park-detail.jpg · Pbdragonwang · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:%E8%88%8A%E5%98%89%E7%BE%A9%E9%85%92%E5%BB%A0%E5%8C%85%E8%A3%9D%E5%B7%A5%E5%BB%A0.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/jiayou-cycleway-detail.jpg · Malcolm Koo（Mk2010） · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Jiayou_Bicycle_Trail%2C_Chiayi_City_%28Taiwan%29.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-water-meter-house-detail.jpg · Malcolm Koo（Mk2010） · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:The_Water_Meter_Room%2C_entrance%2C_Chiayi_%28Taiwan%29.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/beixianghu-park-detail.jpg · Malcolm Koo（Mk2010） · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Niuchou_River%2C_Chiayi_City_Forestry_Culture_Public_Park_%28Taiwan%29.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/mituo-moon-bridge-detail.jpg · Pbdragonwang · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%BD%8C%E9%99%80%E6%98%A0%E6%9C%88%E6%A9%8B%E5%8C%97%E6%AE%B5%E6%A9%8B%E9%9D%A2.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-historical-relics-museum-detail.jpg · Pbdragonwang · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E7%A5%9E%E7%A4%BE%E7%A4%BE%E5%8B%99%E6%89%80.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/renwu-temple-detail.jpg · Pbdragonwang · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E4%BB%81%E6%AD%A6%E5%AE%AE.JPG · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-city-god-temple-detail.jpg · Pbdragonwang · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%9F%8E%E9%9A%8D%E5%BB%9F%E3%80%8C%E8%87%BA%E6%B4%8B%E9%A1%AF%E4%BD%91%E3%80%8D%E5%8C%BE.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-228-memorial-park-detail.jpg · Malcolm Koo（Mk2010） · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:228_Memorial_Park%2C_Monument%2C_Chiayi_City_%28Taiwan%29.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-old-prison-detail.jpg · WU PEI HSUAN · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E7%8D%84%E6%94%BF%E5%8D%9A%E7%89%A9%E9%A4%A8%28%E5%98%89%E7%BE%A9%E8%88%8A%E7%9B%A3%E7%8D%84%29.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-train-station-detail.jpg · Bigmorr · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Chiayi_Railway_Station.JPG · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-art-museum-detail.jpg · 嘉義市政府 · 政府網站資料開放宣告 · https://commons.wikimedia.org/wiki/File:Chiayi_Art_Museum_Gallery.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/taiwan-tile-museum-detail.jpg · 阿道 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Ceiling_of_the_Museum_of_Old_Taiwan_Tiles_20241014.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-sawmill-detail.jpg · Pbdragonwang · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E5%98%89%E7%BE%A9%E8%A3%BD%E6%9D%90%E6%89%80.JPG · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-east-market-detail.jpg · Pbdragonwang · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E6%9D%B1%E5%B8%82%E5%A0%B4_02.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/chiayi-park-detail.jpg · Zu3612403 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%85%AC%E5%9C%92%E4%B8%80%E6%99%AF.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/beimen-old-station-detail.jpg · Mearchan · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:%E8%97%8D%E8%89%B2%E6%99%82%E6%AE%B5%E7%9A%84%E5%98%89%E7%BE%A9%E5%8C%97%E9%96%80%E8%BB%8A%E7%AB%99-1.jpg · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/su-zhou-lian-ancestral-hall-detail.jpg · 國家文化資產網（授權人） · 政府資料開放授權條款第1版 · https://tcmb.culture.tw/zh-tw/detail?id=20000607000002&indexCode=BOCH_CountryCulture_11 · 縮放及轉存 JPEG，未裁切。
+- /images/nearby/gangping-sports-park-detail.jpg · 嘉義市政府／交通部觀光署觀光資訊資料庫 · 政府資料開放授權條款第1版 · https://changhuacounty.swipepoint.app/attraction-en.php?city=chiayi_city&spot=ChiayiCitySpot24 · 沿用來源標示的裁切、縮放與輕度調色版本。
+- /images/nearby/song-of-the-forest-detail.jpg · 阿里山林業鐵路及文化資產管理處 · 政府網站資料開放宣告 · https://afrch.forest.gov.tw/0000309 · 縮放及轉存 JPEG，未裁切。

@@ -1,0 +1,24 @@
+---
+import type { AttractionPhoto } from '../data/nearby-editorial';
+
+interface Props {
+  photo: AttractionPhoto;
+}
+
+const { photo } = Astro.props;
+---
+
+<figure>
+  <img
+    class="w-full max-h-[34rem] rounded-3xl bg-white/5 object-contain"
+    src={photo.path}
+    alt={photo.alt}
+    width={photo.width}
+    height={photo.height}
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption class="mt-3 text-sm leading-6 text-white/70">
+    {photo.alt}。{photo.credit}／<a href={photo.source}>照片來源</a>／<a href={photo.licenseURL}>{photo.license}</a>。{photo.processing}
+  </figcaption>
+</figure>

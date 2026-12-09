@@ -1,0 +1,41 @@
+---
+import type { Editorial } from '../data/nearby-editorial';
+
+interface Props {
+  editorial: Editorial;
+}
+
+const { editorial } = Astro.props;
+---
+
+<section class="site-shell py-14 md:py-20" aria-labelledby="nearby-history-title">
+  <div class="grid gap-8 md:grid-cols-2">
+    <div>
+      <h2 id="nearby-history-title" class="display-serif text-3xl">歷史背景</h2>
+      <p class="section-copy mt-4">{editorial.history}</p>
+    </div>
+    <div>
+      <h2 class="display-serif text-3xl">特色與觀察重點</h2>
+      <p class="section-copy mt-4">{editorial.details}</p>
+    </div>
+  </div>
+</section>
+
+<section class="border-y border-white/10 bg-[#0b1f19] py-14 md:py-20" aria-labelledby="nearby-walk-title">
+  <div class="site-shell">
+    <h2 id="nearby-walk-title" class="display-serif text-3xl md:text-4xl">建議步行順序</h2>
+    <ol class="mt-6 list-decimal space-y-3 pl-6 text-white/80">
+      {editorial.walk.map((step) => <li class="pl-1 leading-relaxed">{step}。</li>)}
+    </ol>
+    <div class="mt-10 grid gap-8 md:grid-cols-2">
+      <div>
+        <h3 class="display-serif text-2xl">交通與入口</h3>
+        <p class="section-copy mt-3">{editorial.travel}</p>
+      </div>
+      <div>
+        <h3 class="display-serif text-2xl">拍攝機位</h3>
+        <p class="section-copy mt-3">{editorial.photoTips}</p>
+      </div>
+    </div>
+  </div>
+</section>
