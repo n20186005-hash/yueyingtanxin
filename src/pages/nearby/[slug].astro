@@ -35,9 +35,14 @@ const breadcrumbs = [
     <p class="display-serif mt-5 text-2xl text-white/80">{guide.focus}</p>
     <p class="section-copy mt-4">{guide.address}</p>
     <div class="mt-6 flex flex-wrap gap-4">
-      <a class="primary-button no-underline" href={guide.map}>開啟景點定位 ↗</a>
-      <a class="secondary-button no-underline" href="#visit">參觀問答</a>
+      <a class="primary-button no-underline" href={guide.map}>Google 地圖景點 ↗</a>
+      <a class="secondary-button no-underline" href="#visit">入口與參觀問答</a>
     </div>
+    {guide.alternateMaps?.length && (
+      <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+        {guide.alternateMaps.map(({ label, url }) => <li><a href={url}>{label} ↗</a></li>)}
+      </ul>
+    )}
     <figure class="mt-10">
       <img class="w-full max-h-[34rem] rounded-3xl bg-white/5 object-contain" src={guide.photo.path} alt={guide.photo.alt}
         width={guide.photo.width} height={guide.photo.height} decoding="async" />

@@ -4,6 +4,7 @@ const path = '/nearby/beimen-old-station/';
 const title = '北門驛參觀指南｜舊木造站房地圖、新站乘車與蘭潭順遊';
 const description = '認識嘉義北門驛的紅檜站房，分清共和路舊驛與忠孝路新站的參觀、乘車需求，整理實景、地圖、建築觀察與接續蘭潭的交通安排。';
 const map = 'https://www.google.com/maps/search/?api=1&query=北門驛&query_place_id=ChIJVZWLpsuVbjQRqyaDOvQNKis';
+const currentStationMap = 'https://www.google.com/maps?cid=11698476492792055442';
 const route = 'https://www.google.com/maps/dir/?api=1&origin=23.465877,120.48071&destination=23.4877124,120.4546372&travelmode=driving';
 const manager = 'https://afrch.forest.gov.tw/0000082';
 const contact = 'https://afrch.forest.gov.tw/Business';
@@ -36,7 +37,7 @@ const breadcrumbs = [{name:'蘭潭月影潭心',item:'https://yueyingtanxin.com/
     <div class="eyebrow">CHOOSE THE RIGHT PLACE</div><h2 id="arrival-title" class="section-title">先選對到訪目的</h2>
     <div class="mt-10 grid gap-4 md:grid-cols-2">
       <article class="info-card"><div class="info-label">古蹟參觀</div><h3 class="info-value">共和路428號</h3><p class="section-copy mt-3">本文的北門驛是木造舊站房。地圖實體與文化資產資料可交叉定位，先看立面，再依現場開放範圍安排停留。</p></article>
-      <article class="info-card"><div class="info-label">搭乘林鐵</div><h3 class="info-value">忠孝路306號</h3><p class="section-copy mt-3">管理處列新北門車站在此營運，售票服務08:00–17:00。發車時間、主題列車報到與停靠安排，使用各自票券及當日公告。<a href={contact}>查管理處聯絡資訊</a>。</p></article>
+      <article class="info-card"><div class="info-label">搭乘林鐵</div><h3 class="info-value">忠孝路306號</h3><p class="section-copy mt-3">管理處列新北門車站在此營運，售票服務08:00–17:00。發車時間、主題列車報到與停靠安排，使用各自票券及當日公告。<a href={currentStationMap}>開啟忠孝路新站售票地圖 ↗</a>・<a href={contact}>查管理處聯絡資訊</a>。</p></article>
     </div>
   </section>
   <section class="border-y border-white/10 bg-[#0b1f19] py-20" aria-labelledby="look-title"><div class="site-shell">

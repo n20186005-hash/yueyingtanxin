@@ -7,11 +7,11 @@
     "address": "嘉義市東區維新路140號",
     "latitude": 23.48619,
     "longitude": 120.45869,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48619%2C120.45869",
+    "map": "https://www.google.com/maps?cid=15440016010631614987",
     "faqs": [
       {
-        "question": "國定古蹟嘉義舊監獄如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區維新路140號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "從維新路140號辨認舊監獄圍牆及灰白正門，由維新路側進場。林森東路另有側門，參觀優先走維新路正門。"
       },
       {
         "question": "舊監獄和現役監獄怎麼分？",
@@ -46,6 +46,10 @@
       {
         "label": "法務部矯正署｜舊監宿舍聚落",
         "url": "https://cyop.mjac.moj.gov.tw/1281199/1283948/1291470/1292038/post"
+      },
+      {
+        "label": "文化資產局｜舊監獄再利用計畫",
+        "url": "https://data.boch.gov.tw/upload/file/2023-06-19/8a6a244b-2892-4432-800a-dcb7ae603068/%E5%98%89%E7%BE%A9%E8%88%8A%E7%9B%A3%E8%A3%9C%E5%85%85%E4%BF%AE%E5%BE%A9%E5%86%8D%E5%88%A9%E7%94%A8%E8%A8%88%E7%95%AB.pdf#page=196"
       }
     ],
     "visit": "管理機關列週二至週日09:00至17:00免費開放，16:40最後入場。部分民俗節日與臨時休館另有公告，定時導覽請以館方當日資訊為準。",
@@ -68,11 +72,11 @@
     "address": "嘉義市西區廣寧街101號",
     "latitude": 23.47681,
     "longitude": 120.44069,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.47681%2C120.44069",
+    "map": "https://www.google.com/maps?cid=10180495778035012720",
     "faqs": [
       {
-        "question": "嘉義市立美術館如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市西區廣寧街101號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "從廣寧街101號一側進入中庭，再找美術館入口。中山路可看到舊公賣局立面，走到廣寧街側再入館。"
       },
       {
         "question": "古蹟棟原本做什麼？",
@@ -103,6 +107,10 @@
       {
         "label": "嘉義市立美術館｜展覽與行前資訊",
         "url": "https://chiayiartmuseum.chiayi.gov.tw/"
+      },
+      {
+        "label": "建築師公會全國聯合會｜館舍入口設計",
+        "url": "https://www.jca.org.tw/upload_files/book_file/20210803003/original/221102144748626367.pdf#page=92"
       }
     ],
     "visit": "以嘉美館官方網站查當期展覽。想專程看古蹟棟或某項展覽，先確定場域與展期。",
@@ -122,14 +130,14 @@
     "slug": "hinoki-village",
     "name": "檜意森活村",
     "focus": "沿林森東路看木造官舍聚落",
-    "address": "嘉義市東區共和路370號",
+    "address": "嘉義市東區共和路356巷3號",
     "latitude": 23.48619,
     "longitude": 120.45406,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48619%2C120.45406",
+    "map": "https://www.google.com/maps?cid=10497536504778918538",
     "faqs": [
       {
-        "question": "檜意森活村如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區共和路370號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "以共和路356巷3號定位，林鐵管理處列林森東路與忠孝路口可到園區，再沿園區路牌進入要看的館舍。共和路370號也見於官方資料，是同一園區的另一定位。"
       },
       {
         "question": "只想看建築，從哪個概念開始？",
@@ -160,6 +168,10 @@
       {
         "label": "林業保育署｜阿里山林業村暨檜意森活村",
         "url": "https://recreation.forest.gov.tw/Forestry/CP?typ_id=0900021"
+      },
+      {
+        "label": "林鐵管理處｜檜意森活村交通",
+        "url": "https://afrch.forest.gov.tw/0000271"
       }
     ],
     "visit": "林業保育署列園區每日10:00至18:00，開放區免費。各店鋪、特展與整修館舍使用自己的規定，若專程到一間官舍，出發前可先查園方最新公告。",
@@ -182,11 +194,11 @@
     "address": "嘉義市東區忠孝路275-1號",
     "latitude": 23.48719,
     "longitude": 120.45169,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48719%2C120.45169",
+    "map": "https://www.google.com/maps?cid=17528431443354687304",
     "faqs": [
       {
-        "question": "嘉義市立博物館如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區忠孝路275-1號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "從忠孝路275-1號找嘉義市立博物館館舍，依館名指標進一樓。忠孝路275號是文化局地址，與博物館門牌分開。"
       },
       {
         "question": "親子參觀先看哪裡？",
@@ -213,6 +225,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000019"
+      },
+      {
+        "label": "嘉義市國際藝術紀錄影展｜館舍路線",
+        "url": "https://ciadff.chiayi.gov.tw/document/2018CIADFF_%E6%89%8B%E5%86%8A.pdf#page=65"
       }
     ],
     "visit": "",
@@ -235,11 +251,11 @@
     "address": "嘉義市東區公園街46號",
     "latitude": 23.48131,
     "longitude": 120.46906,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48131%2C120.46906",
+    "map": "https://www.google.com/maps?cid=8292132840157317169",
     "faqs": [
       {
-        "question": "射日塔如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區公園街46號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "先進嘉義公園，沿公園街46號方向的園內步道找塔身。到塔底看一對雲豹銅雕並依現場指引入內，登塔開放另查。"
       },
       {
         "question": "塔就在嘉義公園裡嗎？",
@@ -266,6 +282,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000020"
+      },
+      {
+        "label": "交通部觀光署｜射日塔及入口辨識",
+        "url": "https://www.tad.gov.tw/m1.aspx?id=8990&sNo=0001117"
       }
     ],
     "visit": "",
@@ -288,11 +308,11 @@
     "address": "嘉義市東區公園街42號",
     "latitude": 23.48119,
     "longitude": 120.46769,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48119%2C120.46769",
+    "map": "https://www.google.com/maps?cid=4092553451150278907",
     "faqs": [
       {
-        "question": "嘉義市史蹟資料館如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區公園街42號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "由嘉義公園內公園街42號的昭和十八 J18 標示辨認木造館舍。先到館舍前院，再看當日入館指引；公園街46號則是射日塔。"
       },
       {
         "question": "兩座館舍原本是什麼？",
@@ -319,6 +339,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000051"
+      },
+      {
+        "label": "文化資產局｜原嘉義神社附屬館所",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19981015000002"
       }
     ],
     "visit": "",
@@ -341,11 +365,11 @@
     "address": "嘉義市東區王田里山子頂270號",
     "latitude": 23.48394,
     "longitude": 120.46781,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48394%2C120.46781",
+    "map": "https://www.google.com/maps?cid=14472399272745910038",
     "faqs": [
       {
-        "question": "嘉義樹木園如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區王田里山子頂270號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "林試所導覽圖標示多處出入口，北側臨民權路；地圖上的山子頂270號是園區定位。園方已公告步道及出入口分區整修，出發前確認最新通行入口並遵循現場圍設。"
       },
       {
         "question": "樹木園與嘉義公園是同一處嗎？",
@@ -357,7 +381,7 @@
       },
       {
         "question": "要怎麼看群狀栽植？",
-        "answer": "選一群外形相近的樹，先看冠層和樹幹，再用標牌比對名稱。官方記錄曾以同種樹群栽植。"
+        "answer": "若相關步道當日可通行，可選一群外形相近的樹，先看冠層和樹幹，再用標牌比對名稱。"
       },
       {
         "question": "林場風清是什麼？",
@@ -372,9 +396,17 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000026"
+      },
+      {
+        "label": "林業試驗所｜嘉義樹木園導覽圖",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/Ext_211.pdf#page=21"
+      },
+      {
+        "label": "林業試驗所｜分區封閉及出入口整修",
+        "url": "https://www.tfri.gov.tw/News_Content.aspx?_CSN=16&n=7495&s=35235"
       }
     ],
-    "visit": "",
+    "visit": "林業試驗所已公告分區整修，範圍包含主要步道及出入口。出發前查最新開放路段，依現場圍設通行。",
     "photo": {
       "path": "/images/nearby/chiayi-arboretum.jpg",
       "width": 3264,
@@ -391,14 +423,14 @@
     "slug": "beixianghu-park",
     "name": "北香湖公園",
     "focus": "沿湖看北香秋荷的城市記憶",
-    "address": "嘉義市西區文化路552號",
+    "address": "嘉義市西區文化路600號一帶",
     "latitude": 23.49356,
     "longitude": 120.44456,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.49356%2C120.44456",
+    "map": "https://www.google.com/maps?cid=6974343197047885458",
     "faqs": [
       {
-        "question": "北香湖公園如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市西區文化路552號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "可從文化路往北香湖公園，Google 地圖主條目在文化路600號；若從友愛路一帶步行，可先用北香湖公園（友愛路口）YouBike 點辨認方位，再依現場步道路口進園。"
       },
       {
         "question": "北香湖公園的名稱從何而來？",
@@ -425,6 +457,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000045"
+      },
+      {
+        "label": "政府 iTaiwan 公開資料｜北香湖公園文化路、友愛路側定位",
+        "url": "https://itaiwan.gov.tw/ITaiwanHotspotQuery/ConditionalQuery?Area=&City=%E5%98%89%E7%BE%A9%E5%B8%82&KeyWord=&Ministry=&Type=1&page=5"
       }
     ],
     "visit": "",
@@ -437,7 +473,13 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Chiayi_City_Forestry_Culture_Public_Park_%28Taiwan%29.jpg",
       "alt": "北香湖水面與林業文化公園岸邊"
-    }
+    },
+    "alternateMaps": [
+      {
+        "label": "友愛路口 YouBike 地圖",
+        "url": "https://www.google.com/maps?cid=12873343797901146136"
+      }
+    ]
   },
   {
     "id": 32,
@@ -447,11 +489,11 @@
     "address": "嘉義市西區文化路",
     "latitude": 23.47956,
     "longitude": 120.44969,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.47956%2C120.44969",
+    "map": "https://www.google.com/maps?cid=6163556499327096060",
     "faqs": [
       {
-        "question": "文化路夜市如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市西區文化路。文化路夜市涵蓋街道範圍，定位用來選約見的路口。"
+        "question": "從哪裡到訪？",
+        "answer": "從中山路與文化路的中央噴水池圓環一帶，沿文化路向南逛。Google 地圖另有靠文化公園的南端夜市條目，會合時約定哪個街口。"
       },
       {
         "question": "文化路夜市和東市場一樣嗎？",
@@ -478,6 +520,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000032"
+      },
+      {
+        "label": "2026嘉義市國際管樂節｜街區位置圖",
+        "url": "https://klctb-ws.klcg.gov.tw/Download.ashx?n=MjAyNuWYiee%2BqeW4guWci%2Bmam%2BeuoeaoguevgF%2FkuK3mlofmkbrpoIEucGRm&u=LzAwMS9VcGxvYWQvNDQxL3JlbGZpbGUvMTI1NzUvMTkxNjcvZjNmNjFlZDEtYzgxNi00MWQ3LWI2NmMtOTc4NDg4OTM5NGFhLnBkZg%3D%3D#page=2"
       }
     ],
     "visit": "",
@@ -490,21 +536,27 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E6%96%87%E5%8C%96%E8%B7%AF%E5%A4%9C%E5%B8%82.jpg",
       "alt": "2013年嘉義文化路夜市街景"
-    }
+    },
+    "alternateMaps": [
+      {
+        "label": "文化公園側夜市地圖",
+        "url": "https://www.google.com/maps?cid=10705305762290683593"
+      }
+    ]
   },
   {
     "id": 71,
     "slug": "chiayi-east-market",
     "name": "嘉義市東公有零售市場",
     "focus": "在老市場看嘉義日常與木構棚架",
-    "address": "嘉義市東區忠孝路光彩街",
+    "address": "嘉義市東區忠孝路與光彩街口",
     "latitude": 23.47867,
     "longitude": 120.45449,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.47867%2C120.45449",
+    "map": "https://www.google.com/maps?cid=11448582673988147931",
     "faqs": [
       {
-        "question": "嘉義市東公有零售市場如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區忠孝路光彩街。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "從忠孝路與光彩街口往市場內的攤道走，找指定店家時再查攤位所在道路。地圖條目定位整個市場，老市場木造館舍也可從忠孝路側辨認。"
       },
       {
         "question": "東市場為什麼也叫草市？",
@@ -531,6 +583,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000071"
+      },
+      {
+        "label": "交通部觀光署｜嘉義市旅遊地圖",
+        "url": "https://www.tad.gov.tw/att/travelCenter/10152.pdf#page=2"
       }
     ],
     "visit": "",
@@ -553,11 +609,11 @@
     "address": "嘉義市東區吳鳳北路168號",
     "latitude": 23.47844,
     "longitude": 120.45406,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.47844%2C120.45406",
+    "map": "https://www.google.com/maps?cid=4930083161119714020",
     "faqs": [
       {
-        "question": "國定古蹟嘉義城隍廟如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區吳鳳北路168號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "從吳鳳北路168號辨認城隍廟牌樓和廟埕，由臨街正面進入；鄰近東市場的攤道是另一處動線。"
       },
       {
         "question": "第一次來可以先看哪一殿？",
@@ -584,6 +640,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000053"
+      },
+      {
+        "label": "臺南市文化資產管理處｜嘉義城隍廟交通資料",
+        "url": "https://tmach-culture.tainan.gov.tw/warehouse/6C985ED0-A75B-4636-A25C-B16D4D49A61A/8037BCEE-B723-40E6-95F6-26EAB6AFCFBD.pdf#page=7"
       }
     ],
     "visit": "",
@@ -606,11 +666,11 @@
     "address": "嘉義市東區北榮街54號",
     "latitude": 23.48156,
     "longitude": 120.45081,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48156%2C120.45081",
+    "map": "https://www.google.com/maps?cid=14214053082381515146",
     "faqs": [
       {
-        "question": "嘉義仁武宮如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區北榮街54號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "走北榮街54號的廟埕，從正面的三川殿入內。用北榮街門牌和完整廟名辨識，避免選到鄰近的城隍廟。"
       },
       {
         "question": "仁武宮主祀哪位神明？",
@@ -637,6 +697,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000052"
+      },
+      {
+        "label": "文化資產局｜嘉義仁武宮主要入口",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19980430000001"
       }
     ],
     "visit": "",
@@ -659,11 +723,11 @@
     "address": "嘉義市東區民權路255號",
     "latitude": 23.48319,
     "longitude": 120.45631,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48319%2C120.45631",
+    "map": "https://www.google.com/maps?cid=6542559255215131230",
     "faqs": [
       {
-        "question": "九華山地藏庵如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區民權路255號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "沿民權路到255號的九華山地藏庵，從臨民權路的廟前一側到訪。到廟埕後再看地藏王菩薩殿及各樓層的現場標示。"
       },
       {
         "question": "主殿供奉誰？",
@@ -690,6 +754,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000008"
+      },
+      {
+        "label": "嘉義市府與地藏庵｜活動到訪地圖",
+        "url": "https://www.pr23.com.tw/download/apply/apply_202505131117_3663806297.pdf#page=5"
       }
     ],
     "visit": "",
@@ -709,14 +777,14 @@
     "slug": "lantan-backhill-trail",
     "name": "蘭潭後山步道",
     "focus": "先辨認山徑入口，再決定走多遠",
-    "address": "嘉義市東區東郊山仔頂",
+    "address": "嘉義市東區蘭潭水庫東側",
     "latitude": 23.47931,
     "longitude": 120.48969,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.47931%2C120.48969",
+    "map": "https://www.google.com/maps?cid=5754102943209137563",
     "faqs": [
       {
-        "question": "蘭潭後山步道如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區東郊山仔頂。此點標示步道區，不代表月影潭心入口，請先核對想走的登山口。"
+        "question": "從哪裡到訪？",
+        "answer": "走主線可按官方小百岳路線，從濟福宮旁找蘭潭步道登山口；北側亦可由大雅路一段、東洋蘭潭別墅對面的產道進入。地圖主條目是步道區定位，請按欲走路線選登山口。"
       },
       {
         "question": "它是月影潭心旁的湖邊散步嗎？",
@@ -743,6 +811,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000062"
+      },
+      {
+        "label": "運動部 i運動平台｜紅毛埤山登山口",
+        "url": "https://isports.sa.gov.tw/Apps/TIS/TIS05/TIS0550M_02V1.aspx?PKNO=61"
       }
     ],
     "visit": "",
@@ -755,21 +827,27 @@
       "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Holland_Lake_Park%2C_Chiayi_%28Taiwan%29.jpg",
       "alt": "2013年蘭潭後山的桃花心木林和沿坡階梯"
-    }
+    },
+    "alternateMaps": [
+      {
+        "label": "濟福宮登山起點地標",
+        "url": "https://www.google.com/maps?cid=16944206002877998601"
+      }
+    ]
   },
   {
     "id": 56,
     "slug": "song-of-the-forest",
     "name": "森林之歌",
     "focus": "從編織與光線看嘉義的林業意象",
-    "address": "嘉義市東區林森西路",
+    "address": "嘉義市東區文化路與林森西路一帶",
     "latitude": 23.48669,
     "longitude": 120.44831,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48669%2C120.44831",
+    "map": "https://www.google.com/maps?cid=9117972354589543370",
     "faqs": [
       {
-        "question": "森林之歌如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區林森西路。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "從文化路與林森西路附近的地面人行動線往林業文化園區，循森林之歌標示到戶外裝置。Google 地圖用文化路定位，市府景點資料用林森西路描述。"
       },
       {
         "question": "它和蘭潭的月影潭心是同一件作品嗎？",
@@ -800,6 +878,10 @@
       {
         "label": "林業保育署｜場域開放資訊",
         "url": "https://recreation.forest.gov.tw/Forestry/CP?typ_id=0900021"
+      },
+      {
+        "label": "林業保育署｜嘉義林業文化園區導覽圖",
+        "url": "https://recreation.forest.gov.tw/Files/Forestry/FR/DM/0900041/%E7%B6%9C%E5%90%88%E5%B0%8E%E8%A6%BD%E6%91%BA%E9%A0%81%20New%20%20%28%E4%B8%AD%E6%96%87%E7%89%88%29.pdf#page=6"
       }
     ],
     "visit": "林業保育署列森林之歌為全天開放的戶外場域。步行靠近鐵路時依沿線分隔與告示通行。",
@@ -822,11 +904,11 @@
     "address": "嘉義市東區林森西路2號",
     "latitude": 23.48631,
     "longitude": 120.45131,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48631%2C120.45131",
+    "map": "https://www.google.com/maps?cid=17348345739749407186",
     "faqs": [
       {
-        "question": "阿里山森林鐵路車庫園區如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區林森西路2號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "到林森西路2號，沿林森西路找車庫園區的遊客入口。這裡是展示園區，乘車要到各班次指定的車站，隔壁林森西路4號是製材所。"
       },
       {
         "question": "車庫園區與北門驛有何不同？",
@@ -876,14 +958,14 @@
     "slug": "chiayi-sawmill",
     "name": "嘉義製材所",
     "focus": "從動力室到工場追溯木材加工",
-    "address": "嘉義市東區東區林森西路4號",
+    "address": "嘉義市東區林森西路4號",
     "latitude": 23.48644,
     "longitude": 120.45106,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48644%2C120.45106",
+    "map": "https://www.google.com/maps?cid=1645590583849982005",
     "faqs": [
       {
-        "question": "嘉義製材所如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區東區林森西路4號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "林森西路4號是製材所園區位置。林鐵管理處仍公告整修暫停開放，公眾入口目前不列為可通行，請等園方公布重開動線後再安排行程。"
       },
       {
         "question": "從2024年底開始的施工是否已結束？",
@@ -914,9 +996,13 @@
       {
         "label": "林鐵管理處｜分期開放規劃",
         "url": "https://afrch.forest.gov.tw/0000535"
+      },
+      {
+        "label": "林鐵管理處｜嘉義製材所暫停開放",
+        "url": "https://afrch.forest.gov.tw/0000268"
       }
     ],
-    "visit": "林業保育署與林鐵管理處分別公開過暫停開放與分期開放資訊。出發前查欲參觀的建物當日是否已開放。",
+    "visit": "林鐵管理處仍公告園區自2024年12月30日起因工程暫停開放，開園日期另行公告。",
     "photo": {
       "path": "/images/nearby/chiayi-sawmill.jpg",
       "width": 960,
@@ -933,14 +1019,14 @@
     "slug": "chiayi-cultural-creative-park",
     "name": "嘉義文化創意產業園區",
     "focus": "在嘉義舊酒廠認識製酒產業",
-    "address": "嘉義市東區中山路616號",
+    "address": "嘉義市西區中山路616號",
     "latitude": 23.47694,
     "longitude": 120.44006,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.47694%2C120.44006",
+    "map": "https://www.google.com/maps?cid=3210955868177858652",
     "faqs": [
       {
-        "question": "嘉義文化創意產業園區如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區中山路616號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "從嘉義車站前站沿中山路往616號，循園區標示步行入場。開車時另找園方標出的中山路靠光彩街停車場入口。"
       },
       {
         "question": "園區以前生產什麼？",
@@ -967,6 +1053,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000033"
+      },
+      {
+        "label": "嘉義文化創意產業園區｜到訪與停車入口",
+        "url": "https://www.g9cip.com/transportation/"
       }
     ],
     "visit": "",
@@ -989,11 +1079,11 @@
     "address": "嘉義市西區中山路528號",
     "latitude": 23.47906,
     "longitude": 120.44119,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.47906%2C120.44119",
+    "map": "https://www.google.com/maps?cid=13674306530019747914",
     "faqs": [
       {
-        "question": "嘉義火車站如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市西區中山路528號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "看舊站立面或到前站大廳，走中山路528號。搭客運或由後站到站，走轉運中心側的中興路1號；前後站通行依臺鐵施工及站內動線標示。"
       },
       {
         "question": "看古蹟要去哪一側？",
@@ -1020,6 +1110,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000063"
+      },
+      {
+        "label": "臺鐵｜嘉義站轉乘與前後站定位",
+        "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip00H/tipH41/viewTransfer/4080"
       }
     ],
     "visit": "",
@@ -1032,7 +1126,13 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E7%81%AB%E8%BB%8A%E7%AB%99.jpg",
       "alt": "嘉義火車站站舍與前方廣場的歷史照片"
-    }
+    },
+    "alternateMaps": [
+      {
+        "label": "中興路後站地圖",
+        "url": "https://www.google.com/maps?cid=7177491410863655901"
+      }
+    ]
   },
   {
     "id": 65,
@@ -1042,11 +1142,11 @@
     "address": "嘉義市西區林森西路282號",
     "latitude": 23.48331,
     "longitude": 120.44606,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48331%2C120.44606",
+    "map": "https://www.google.com/maps?cid=2018172970120197506",
     "faqs": [
       {
-        "question": "臺灣花磚博物館如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市西區林森西路282號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "在林森西路282號找花磚老街屋的臨街門口，依館方張貼的入館及排隊指示等候。"
       },
       {
         "question": "花磚與陶塑有什麼不同？",
@@ -1073,6 +1173,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000065"
+      },
+      {
+        "label": "臺灣花磚博物館｜館舍地址",
+        "url": "https://www.1920t.com/pages/aboutus"
       }
     ],
     "visit": "",
@@ -1092,14 +1196,14 @@
     "slug": "gangping-sports-park",
     "name": "港坪運動公園",
     "focus": "依球場、遊戲場與輪類活動選區",
-    "address": "嘉義市西區體育路2號",
+    "address": "嘉義市西區大同路320號",
     "latitude": 23.477,
     "longitude": 120.42213,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.477%2C120.42213",
+    "map": "https://www.google.com/maps?cid=15689186069996045705",
     "faqs": [
       {
-        "question": "港坪運動公園如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市西區體育路2號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "使用西區大同路320號，從大同路側依場館及停車標示進園。體育路2號是另一處市立田徑場的門牌，請核對導航是否選到西區港坪。"
       },
       {
         "question": "只想散步需要帶球具嗎？",
@@ -1126,6 +1230,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000022"
+      },
+      {
+        "label": "全國運動場館資訊網｜港坪運動公園交通",
+        "url": "https://iplay.sports.gov.tw/gyminfo/index/16450"
       }
     ],
     "visit": "",
@@ -1145,14 +1253,14 @@
     "slug": "mituo-moon-bridge",
     "name": "彌陀映月橋",
     "focus": "從八掌溪岸看單塔斜張橋",
-    "address": "嘉義市東區嘉義縣市交接處",
+    "address": "嘉義市彌陀路一帶、八掌溪縣市交界",
     "latitude": 23.46156,
     "longitude": 120.46844,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.46156%2C120.46844",
+    "map": "https://www.google.com/maps?cid=17642784542889497131",
     "faqs": [
       {
-        "question": "彌陀映月橋如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區嘉義縣市交接處。網址定位為跨河景觀橋，出發前請先選嘉義市側或縣側的河岸入口。"
+        "question": "從哪裡到訪？",
+        "answer": "從嘉義市出發可沿彌陀路與學府路一帶的綠映水漾公園走河岸步道，往道將圳、彌陀映月橋方向。地圖主條目落在橋上；嘉義縣側接中埔鄉和美一帶。"
       },
       {
         "question": "橋跨的是哪條河？",
@@ -1179,6 +1287,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000048"
+      },
+      {
+        "label": "水利署｜道將圳水環境改善計畫",
+        "url": "https://www-ws.wra.gov.tw/001/Upload/oldFile/media/54266/2%E7%B6%A0%E5%9C%92%E9%81%93%E9%81%93%E5%B0%87%E5%9C%B3%E6%95%B4%E9%AB%94%E5%B7%A5%E4%BD%9C%E8%A8%88%E7%95%AB%E6%9B%B8.pdf#page=14"
       }
     ],
     "visit": "",
@@ -1201,15 +1313,15 @@
     "address": "嘉義市西區世賢路四段600號",
     "latitude": 23.46219,
     "longitude": 120.44731,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.46219%2C120.44731",
+    "map": "https://www.google.com/maps?cid=5052524445418200403",
     "faqs": [
       {
-        "question": "嘉油鐵馬道如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市西區世賢路四段600號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "起騎可選世賢路與南京東街路口的世賢路端，或從新民路465巷口接入。地圖條目定位世賢路端，到現場請走自行車道花廊入口。"
       },
       {
         "question": "從哪裡開始騎？",
-        "answer": "嘉義市起點在世賢路四段中油廠區旁，循自行車道標誌進入。地圖點只用來定位，進場前看路側標示。"
+        "answer": "想走完整段可從世賢路端開始，沿舊鐵道的車道依路口標示前進。只想短騎，可從新民路接入並沿原路折返。"
       },
       {
         "question": "官方所列的全長涵蓋哪一段？",
@@ -1232,6 +1344,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000035"
+      },
+      {
+        "label": "交通部台灣騎跡｜嘉油鐵馬道路線入口",
+        "url": "https://taiwanbike.tw/bikeRoute/search/22120200001000"
       }
     ],
     "visit": "",
@@ -1254,11 +1370,11 @@
     "address": "嘉義市東區垂楊路326號",
     "latitude": 23.47431,
     "longitude": 120.45156,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.47431%2C120.45156",
+    "map": "https://www.google.com/maps?cid=10248794548814970256",
     "faqs": [
       {
-        "question": "蘇周連宗祠如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區垂楊路326號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "走垂楊路326號，從臨街院門辨認宗祠。文化資產資料列有對外參觀安排，欲進院與室內時，先查宗親會當日管理及祭祀公告。"
       },
       {
         "question": "怎麼從街上辨認宗祠？",
@@ -1274,7 +1390,7 @@
       },
       {
         "question": "平日可以自行進入嗎？",
-        "answer": "宗祠有宗族祭祀活動，安排以街邊可見的外觀為主。要參觀內院或拍攝祭祀，先確認是否有公開活動或取得同意。"
+        "answer": "文化資產資料列有對外參觀安排。宗祠亦有祭祀活動，欲入內請先核對宗親會當日公告；拍攝祭祀前請取得同意。"
       },
       {
         "question": "還能和哪個市區史蹟一起看？",
@@ -1285,6 +1401,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000011"
+      },
+      {
+        "label": "文化資產局｜嘉義蘇周連宗祠",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/20000607000002"
       }
     ],
     "visit": "",
@@ -1307,11 +1427,11 @@
     "address": "嘉義市東區蘭井街83號",
     "latitude": 23.47781,
     "longitude": 120.45444,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.47781%2C120.45444",
+    "map": "https://www.google.com/maps?cid=17768464963119453510",
     "faqs": [
       {
-        "question": "紅毛井如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區蘭井街83號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "井址位在蘭井街83號前、靠近忠孝路口。沿人行空間找井圈和說明牌，停留在現場保護範圍之外。"
       },
       {
         "question": "抵達附近後要找什麼？",
@@ -1364,11 +1484,11 @@
     "address": "嘉義市西區民權路忠義街交叉口",
     "latitude": 23.48169,
     "longitude": 120.44781,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48169%2C120.44781",
+    "map": "https://www.google.com/maps?cid=2088612773159122062",
     "faqs": [
       {
-        "question": "中正公園如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市西區民權路忠義街交叉口。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "可從民權路與忠義街交叉口一側找公園步道；Google 地圖列北榮街115號，是公園另一側。若要到露天舞台，進園後沿座席及活動標示步行。"
       },
       {
         "question": "從哪個路口最容易找到公園？",
@@ -1417,11 +1537,11 @@
     "address": "嘉義市西區中山路中段圓環",
     "latitude": 23.47994,
     "longitude": 120.44969,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.47994%2C120.44969",
+    "map": "https://www.google.com/maps?cid=6121213710833407856",
     "faqs": [
       {
-        "question": "中央噴水池如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市西區中山路中段圓環。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "在中山路與文化路交會的圓環外側人行道看噴水池及銅像。要換角度時用有號誌的穿越線，無需進入圓環車道。"
       },
       {
         "question": "站在哪裡看圓環最方便？",
@@ -1448,6 +1568,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000031"
+      },
+      {
+        "label": "政府 iTaiwan 公開資料｜中央噴水池圓環路側位置",
+        "url": "https://itaiwan.gov.tw/ITaiwanHotspotQuery/ConditionalQuery?Area=&City=%E5%98%89%E7%BE%A9%E5%B8%82&KeyWord=&Ministry=&Type=1&page=4"
       }
     ],
     "visit": "",
@@ -1467,14 +1591,14 @@
     "slug": "chiayi-water-meter-house",
     "name": "水源地水錶室",
     "focus": "在民權路旁看早期給水工程留下的小屋",
-    "address": "嘉義市東區民權路2號",
+    "address": "嘉義市東區民權路旁（嘉義農業試驗分所對面）",
     "latitude": 23.48406,
     "longitude": 120.47081,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.48406%2C120.47081",
+    "map": "https://www.google.com/maps?cid=15644396818740052951",
     "faqs": [
       {
-        "question": "水源地水錶室如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區民權路2號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "由民權路找農業試驗分所對面的獨立小屋及鐵門。Google 地圖顯示民權路2號，文化資產資料以道路旁定位；2號也是農試分所登錄地址。從路側觀察；文化資產資料列室內未開放參觀。"
       },
       {
         "question": "水錶室以前記錄什麼？",
@@ -1486,7 +1610,7 @@
       },
       {
         "question": "能進屋看設備嗎？",
-        "answer": "可先把行程安排為戶外看建築。室內開放隨管理與活動調整，現場若有圍欄或上鎖，留在外側即可。"
+        "answer": "文化資產資料列室內未開放參觀。從民權路側看外觀，量水器及室內配置可查文化資產資料。"
       },
       {
         "question": "它和蘭潭是同一個參觀入口嗎？",
@@ -1505,9 +1629,13 @@
       {
         "label": "國家文化記憶庫｜水源地水錶室",
         "url": "https://tcmb.culture.tw/zh-tw/detail?id=20020806000002&indexCode=BOCH_CountryCulture_12"
+      },
+      {
+        "label": "文化資產局｜對街農業試驗分所門牌",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/historicalBuilding/20020806000003"
       }
     ],
-    "visit": "文化資產資料可查舊量水器、門窗和柱式細節。室內參觀依現場管理安排。",
+    "visit": "文化資產資料列室內未開放。由民權路的人行空間觀察建築外觀。",
     "photo": {
       "path": "/images/nearby/chiayi-water-meter-house.jpg",
       "width": 1280,
@@ -1527,11 +1655,11 @@
     "address": "嘉義市東區大雅路二段695號",
     "latitude": 23.47631,
     "longitude": 120.46244,
-    "map": "https://www.google.com/maps/search/?api=1&query=23.47631%2C120.46244",
+    "map": "https://www.google.com/maps?cid=7920588688800585007",
     "faqs": [
       {
-        "question": "嘉義市二二八紀念公園如何定位？",
-        "answer": "市府景點資料列出的地點是嘉義市東區大雅路二段695號。可用本頁連結開啟市府資料所列座標，再依路牌確認實際入口。"
+        "question": "從哪裡到訪？",
+        "answer": "以大雅路二段695號定位，從大雅路與啟明路交會處一帶依園區步道指標往紀念碑。地圖條目是大雅路上的公園，附近另有公園及其他二二八紀念設施。"
       },
       {
         "question": "和嘉義公園入口如何區分？",
@@ -1558,6 +1686,10 @@
       {
         "label": "觀光署開放資料｜嘉義市政府景點紀錄",
         "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000055"
+      },
+      {
+        "label": "二二八事件紀念基金會｜大雅路紀念公園",
+        "url": "https://www.228.org.tw/en/monument"
       }
     ],
     "visit": "",
