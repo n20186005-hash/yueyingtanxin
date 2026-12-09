@@ -1,0 +1,79 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import guides from '../../data/nearby-guides.json';
+
+export function getStaticPaths() {
+  return guides.map((guide) => ({ params: { slug: guide.slug }, props: { guide } }));
+}
+
+const { guide } = Astro.props;
+const path = `/nearby/${guide.slug}/`;
+const title = `${guide.name}參觀指南｜${guide.focus}`;
+const description = guide.faqs[1].answer;
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  name: guide.name,
+  url: `https://yueyingtanxin.com${path}`,
+  image: `https://yueyingtanxin.com${guide.photo.path}`,
+  address: guide.address,
+  geo: { '@type': 'GeoCoordinates', latitude: guide.latitude, longitude: guide.longitude },
+  hasMap: guide.map,
+};
+const breadcrumbs = [
+  { name: '蘭潭月影潭心', item: 'https://yueyingtanxin.com/' },
+  { name: '周邊景點', item: 'https://yueyingtanxin.com/nearby/' },
+  { name: guide.name, item: `https://yueyingtanxin.com${path}` },
+];
+---
+
+<Layout {title} {description} {path} {breadcrumbs} {structuredData} faqs={guide.faqs}
+  socialImage={guide.photo.path} socialImageAlt={guide.photo.alt}>
+  <section class="site-shell pt-28 pb-14 md:pt-36" aria-labelledby="place-title">
+    <nav class="breadcrumb mb-6" aria-label="所在位置"><a href="/">蘭潭月影潭心</a> › <a href="/nearby/">周邊景點</a> › {guide.name}</nav>
+    <h1 id="place-title" class="section-title">{guide.name}</h1>
+    <p class="display-serif mt-5 text-2xl text-white/80">{guide.focus}</p>
+    <p class="section-copy mt-4">{guide.address}</p>
+    <div class="mt-6 flex flex-wrap gap-4">
+      <a class="primary-button no-underline" href={guide.map}>開啟景點定位 ↗</a>
+      <a class="secondary-button no-underline" href="#visit">參觀問答</a>
+    </div>
+    <figure class="mt-10">
+      <img class="w-full max-h-[34rem] rounded-3xl bg-white/5 object-contain" src={guide.photo.path} alt={guide.photo.alt}
+        width={guide.photo.width} height={guide.photo.height} decoding="async" />
+      <figcaption class="mt-3 text-sm leading-6 text-white/70">
+        {guide.photo.alt}。{guide.photo.credit}／<a href={guide.photo.source}>照片來源</a>／<a href={guide.photo.licenseURL}>{guide.photo.license}</a>。
+        使用來源提供的影像檔，未另行裁切。
+      </figcaption>
+    </figure>
+  </section>
+  {guide.visit && (
+    <section class="site-shell pb-12" aria-labelledby="notice-title">
+      <h2 id="notice-title" class="section-title">行前資訊</h2>
+      <p class="section-copy mt-4">{guide.visit}</p>
+    </section>
+  )}
+  <section id="visit" class="site-shell pb-20" aria-labelledby="faq-title">
+    <h2 id="faq-title" class="section-title">參觀問答</h2>
+    <div class="mt-6">
+      {guide.faqs.map(({ question, answer }) => (
+        <details class="faq-item"><summary>{question}</summary><p>{answer}</p></details>
+      ))}
+    </div>
+  </section>
+  <section class="site-shell pb-20" aria-labelledby="sources-title">
+    <h2 id="sources-title" class="display-serif text-2xl">資料來源</h2>
+    <p class="section-copy mt-4">蘭潭月影潭心旅遊指南編輯整理，核對日期 2026-12-08。</p>
+    <ul class="mt-4 space-y-2">
+      {guide.sources.map(({ label, url }) => <li><a href={url}>{label}</a></li>)}
+    </ul>
+    <div class="mt-8 flex flex-wrap gap-4">
+      <a class="secondary-button no-underline" href="/nearby/">查看周邊景點</a>
+      <a class="secondary-button no-underline" href="/transport/">月影潭心交通</a>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  :global(body:has(#place-title) .nav-scroll a) { flex-shrink: 0; white-space: nowrap; }
+</style>

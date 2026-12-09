@@ -1,0 +1,21 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import guides from '../../data/nearby-guides.json';
+
+const title = '蘭潭月影潭心周邊景點｜嘉義市區順遊指南';
+const description = '依建築、展覽與戶外散步等主題，挑選嘉義市區與蘭潭周邊的獨立參觀景點。';
+---
+
+<Layout {title} {description} path="/nearby/" breadcrumbName="周邊景點">
+  <section class="site-shell pt-28 pb-20 md:pt-36" aria-labelledby="nearby-title">
+    <h1 id="nearby-title" class="section-title">月影潭心周邊景點</h1>
+    <p class="section-copy mt-5">先選市區想停留的地點，把需配合開放的室內參觀排好，再查前往蘭潭的交通。</p>
+    <ul class="mt-10 grid gap-4 md:grid-cols-2">
+      <li class="info-card"><a href="/nearby/chiayi-park/">嘉義公園</a><p class="section-copy mt-2">在公園散步，依時間選館舍或觀景塔。</p></li>
+      <li class="info-card"><a href="/nearby/beimen-old-station/">北門驛</a><p class="section-copy mt-2">認識木造舊站房，分清參觀與乘車入口。</p></li>
+      {guides.map((guide) => (
+        <li class="info-card"><a href={`/nearby/${guide.slug}/`}>{guide.name}</a><p class="section-copy mt-2">{guide.focus}</p></li>
+      ))}
+    </ul>
+  </section>
+</Layout>
