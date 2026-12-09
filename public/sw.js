@@ -1,5 +1,5 @@
-const CACHE = 'yueyingtanxin-v1';
-const PRECACHE = ['/', '/index.html', '/images/og.webp', '/favicon.svg', '/manifest.webmanifest'];
+const CACHE = 'yueyingtanxin-v2';
+const PRECACHE = ['/', '/images/og.webp', '/favicon.svg', '/manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -20,17 +20,26 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // 導覽請求：網路優先，離線時回退至快取的首頁。
+  // 導覽請求：保留伺服器狀態；離線時只使用同一網址的成功頁面。
   if (request.mode === 'navigate') {
-    event.respondWith(
-      fetch(request)
-        .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put('/index.html', copy));
-          return response;
-        })
-        .catch(() => caches.match('/index.html'))
-    );
+    const navigation = fetch(request);
+    event.waitUntil(navigation.then(async (response) => {
+      if (response.ok) {
+        const copy = response.clone();
+        const cache = await caches.open(CACHE);
+        await cache.put(request, copy);
+      } else if (response.status === 404) {
+        const cache = await caches.open(CACHE);
+        await cache.delete(request);
+      }
+    }).catch(() => {}));
+    event.respondWith(navigation.catch(async () => {
+      const cached = await caches.match(request);
+      return cached ?? new Response('目前處於離線狀態，無法開啟這個頁面。請連線後重試。', {
+        status: 503,
+        headers: { 'content-type': 'text/plain; charset=utf-8' },
+      });
+    }));
     return;
   }
 

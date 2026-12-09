@@ -55,10 +55,13 @@ export default {
       return handleWeather(caches.default, ctx);
     }
 
-    let response = await env.ASSETS.fetch(request);
-    if (response.status === 404 && (request.headers.get('accept') || '').includes('text/html')) {
-      response = await env.ASSETS.fetch(new Request(`${url.origin}/index.html`));
+    if (['/404', '/404/', '/404.html', '/404/index', '/404/index.html'].includes(url.pathname)) {
+      const errorPage = await env.ASSETS.fetch(new Request(new URL('/404', url), {
+        method: request.method,
+      }));
+      return new Response(errorPage.body, { status: 404, headers: errorPage.headers });
     }
-    return response;
+
+    return env.ASSETS.fetch(request);
   },
 };
