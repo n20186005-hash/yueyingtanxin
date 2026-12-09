@@ -1,0 +1,116 @@
+---
+import NearbyAbout from './NearbyAbout.astro';
+import type { Editorial } from '../data/nearby-editorial';
+import type { VisitorGuide } from '../data/nearby-visitor';
+
+interface Props {
+  name: string;
+  editorial: Editorial;
+  visitor: VisitorGuide;
+  notice?: string;
+}
+
+const { name, editorial, visitor, notice } = Astro.props;
+const facts = [
+  { label: '景點名稱', value: name },
+  { label: '景點類型', value: visitor.category },
+  { label: '地址', value: visitor.address },
+  { label: '建議停留', value: visitor.duration },
+];
+---
+
+<section class="site-shell pb-14 md:pb-20" aria-labelledby="nearby-intro-title">
+  <h2 id="nearby-intro-title" class="display-serif text-3xl md:text-4xl">探索{name}</h2>
+  <p class="section-copy mt-4 max-w-3xl">{visitor.intro}</p>
+  <div class="my-8 grid gap-4 md:grid-cols-2">
+    <div class="info-card">
+      <h3 class="display-serif text-xl">遊覽建議</h3>
+      <p class="section-copy mt-3">{visitor.advice}</p>
+    </div>
+    <div class="info-card">
+      <h3 class="display-serif text-xl">景點特色</h3>
+      <p class="section-copy mt-3">{editorial.details}</p>
+    </div>
+  </div>
+  <NearbyAbout {name} {editorial} />
+</section>
+
+<section class="border-y border-white/10 bg-[#0b1f19] py-12 md:py-16" aria-labelledby="nearby-basics-title">
+  <div class="site-shell">
+    <h2 id="nearby-basics-title" class="display-serif scroll-mt-28 text-3xl md:text-4xl">基本資訊</h2>
+    <table class="mt-6 w-full border-collapse text-left leading-relaxed">
+      <tbody>
+        {facts.map(({ label, value }) => (
+          <tr class="border-b border-white/10">
+            <th scope="row" class="w-28 py-3 pr-4 align-top font-medium">{label}</th>
+            <td class="py-3 text-white/80">{value}</td>
+          </tr>
+        ))}
+        {visitor.phone && (
+          <tr class="border-b border-white/10">
+            <th scope="row" class="w-28 py-3 pr-4 align-top font-medium">聯絡電話</th>
+            <td class="py-3"><a href={`tel:${visitor.phone.replace(/[^0-9+]/g, '')}`}>{visitor.phone}</a></td>
+          </tr>
+        )}
+      </tbody>
+    </table>
+    <div class="mt-8 grid gap-4 md:grid-cols-2">
+      <div class="info-card">
+        <h3 id="nearby-hours-title" class="display-serif scroll-mt-28 text-2xl">開放時間</h3>
+        <p class="section-copy mt-3">{visitor.hours}。</p>
+      </div>
+      <div class="info-card">
+        <h3 id="nearby-price-title" class="display-serif text-2xl">門票與費用</h3>
+        <p class="section-copy mt-3">{visitor.fees}。</p>
+      </div>
+    </div>
+    <ul class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+      {visitor.sources.map(({ label, url }) => <li><a href={url}>{label} ↗</a></li>)}
+    </ul>
+    <div class="mt-10">
+      <h3 id="nearby-transport-title" class="display-serif text-2xl">交通方式</h3>
+      <p class="section-copy mt-3 max-w-3xl">{editorial.travel}</p>
+      <a class="mt-3 inline-block text-sm" href="#nearby-map-title">查看地址、入口與路線</a>
+    </div>
+  </div>
+</section>
+
+<section class="site-shell py-14 md:py-20" aria-labelledby="nearby-history-title">
+  <h2 id="nearby-history-title" class="display-serif text-3xl md:text-4xl">發現{name}的魅力</h2>
+  <div class="mt-6 grid gap-8 md:grid-cols-2">
+    <div>
+      <h3 class="display-serif text-xl">歷史背景</h3>
+      <p class="section-copy mt-3">{editorial.history}</p>
+    </div>
+    <div>
+      <h3 class="display-serif text-xl">文化意義</h3>
+      <p class="section-copy mt-3">{visitor.culture}</p>
+    </div>
+  </div>
+  <div class="mt-8 max-w-3xl">
+    <h3 class="display-serif text-xl">到現場怎麼看</h3>
+    <p class="section-copy mt-3">{visitor.experience}</p>
+  </div>
+</section>
+
+<section class="border-y border-white/10 bg-[#0b1f19] py-14 md:py-20" aria-labelledby="nearby-walk-title">
+  <div class="site-shell">
+    <h2 id="nearby-walk-title" class="display-serif scroll-mt-28 text-3xl md:text-4xl">建議遊覽路線</h2>
+    <p class="section-copy mt-4">建議停留 {visitor.duration}。</p>
+    <ol class="mt-6 list-decimal space-y-3 pl-6 text-white/80">
+      {editorial.walk.map((step) => <li class="pl-1 leading-relaxed">{step.replace(/。$/, '')}。</li>)}
+    </ol>
+    <a class="mt-6 inline-block text-sm" href={`/nearby/${visitor.nextStop}/`}>行程下一站：{visitor.nextName} ↗</a>
+    <div class="mt-10 grid gap-8 md:grid-cols-2">
+      <div>
+        <h3 id="nearby-notice-title" class="display-serif text-2xl">遊覽須知</h3>
+        <p class="section-copy mt-3">{visitor.notice}</p>
+        {notice && <p class="section-copy mt-3">{notice}</p>}
+      </div>
+      <div>
+        <h3 id="nearby-photo-tips-title" class="display-serif scroll-mt-28 text-2xl">拍攝機位</h3>
+        <p class="section-copy mt-3">{editorial.photoTips}</p>
+      </div>
+    </div>
+  </div>
+</section>

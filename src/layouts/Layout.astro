@@ -8,14 +8,18 @@ interface Props {
   breadcrumbName?: string;
   faqs?: { question: string; answer: string }[];
   noIndex?: boolean;
+  structuredData?: Record<string, unknown>;
+  breadcrumbs?: { name: string; item: string }[];
+  socialImage?: string;
+  socialImageAlt?: string;
 }
 
-const { title, description, path, breadcrumbName, faqs, noIndex = false } = Astro.props;
+const { title, description, path, breadcrumbName, faqs, noIndex = false, structuredData, breadcrumbs, socialImage, socialImageAlt } = Astro.props;
 
 const DOMAIN_NAME = 'yueyingtanxin.com';
 const siteBase = Astro.site ? Astro.site.toString().replace(/\/$/, '') : `https://${DOMAIN_NAME}`;
 const canonicalURL = Astro.site ? new URL(path, Astro.site).toString() : `https://${DOMAIN_NAME}${path}`;
-const ogImageURL = Astro.site ? new URL('/images/og.webp', Astro.site).toString() : `https://${DOMAIN_NAME}/images/og.webp`;
+const ogImageURL = Astro.site ? new URL(socialImage ?? '/images/og.webp', Astro.site).toString() : `https://${DOMAIN_NAME}${socialImage ?? "/images/og.webp"}`;
 
 const mapsURL =
   'https://www.google.com/maps/place/%E5%85%B0%E6%BD%AD%E6%9C%88%E5%BD%B1%E6%BD%AD%E5%BF%83/data=!4m7!3m6!1s0x346e9458614570cb:0xfde645383820da8b!8m2!3d23.465877!4d120.48071!16s%2Fg%2F11fxxxvc6p!19sChIJy3BFYViUbjQRi9ogODhF5v0?authuser=0&hl=zh-CN&rclk=1';
@@ -84,7 +88,7 @@ if (breadcrumbName) {
 const breadcrumbStructuredData = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
-  itemListElement: breadcrumbItems.map((item, index) => ({
+  itemListElement: (breadcrumbs ?? breadcrumbItems).map((item, index) => ({
     '@type': 'ListItem',
     position: index + 1,
     name: item.name,
@@ -122,6 +126,9 @@ const guideLinks = [
   { href: '/water-show/', label: '音樂噴泉水舞' },
   { href: '/transport/', label: '交通與停車' },
   { href: '/night-view/', label: '夜景與拍照' },
+  { href: '/nearby/chiayi-park/', label: '嘉義公園散步' },
+  { href: '/nearby/beimen-old-station/', label: '北門驛參觀' },
+  { href: '/nearby/', label: '周邊景點總覽' },
 ];
 
 const toolLinks = [
@@ -154,12 +161,12 @@ const toolLinks = [
     <meta property="og:description" content={description} />
     {canonicalURL && <meta property="og:url" content={canonicalURL} />}
     {ogImageURL && <meta property="og:image" content={ogImageURL} />}
-    {ogImageURL && <meta property="og:image:alt" content="蘭潭月影潭心 · 嘉義市蘭潭湖畔" />}
+    {ogImageURL && <meta property="og:image:alt" content={socialImageAlt ?? "蘭潭月影潭心 · 嘉義市蘭潭湖畔"} />}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     {ogImageURL && <meta name="twitter:image" content={ogImageURL} />}
-    <script type="application/ld+json" set:html={JSON.stringify(attractionStructuredData)} />
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData ?? attractionStructuredData)} />
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
     {faqStructuredData && <script type="application/ld+json" set:html={JSON.stringify(faqStructuredData)} />}
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>

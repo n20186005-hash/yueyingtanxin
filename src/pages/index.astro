@@ -15,6 +15,43 @@ const ratingCount = 4194;
 const ratingSynced = '2026 年 10 月';
 const nearbyLandmark1 = '蘭潭音樂噴泉';
 const nearbyLandmark2 = '檜意森活村';
+const nearbyTrips = [
+  {
+    title: '湖邊散步接山徑',
+    description: '先看湖岸，再依路況和體力選山徑或平路。步道和水景各有不同的到訪點。',
+    places: [
+      { href: '/nearby/lantan-backhill-trail/', label: '蘭潭後山步道' },
+      { href: '/nearby/mituo-moon-bridge/', label: '彌陀映月橋' },
+    ],
+  },
+  {
+    title: '公園、館舍與登塔',
+    description: '從啟明路進嘉義公園，館舍和觀景塔各自核對入場時間。',
+    places: [
+      { href: '/nearby/chiayi-park/', label: '嘉義公園' },
+      { href: '/nearby/chiayi-historical-relics-museum/', label: '嘉義市史蹟資料館' },
+      { href: '/nearby/sun-shooting-tower/', label: '射日塔' },
+    ],
+  },
+  {
+    title: '從木造官舍走到舊驛',
+    description: '在林森路一帶看木造街廓和林鐵史。看舊站房和搭車請選不同入口。',
+    places: [
+      { href: '/nearby/hinoki-village/', label: '檜意森活村' },
+      { href: '/nearby/beimen-old-station/', label: '北門驛' },
+      { href: '/nearby/alishan-railway-garage-park/', label: '林鐵車庫園區' },
+    ],
+  },
+  {
+    title: '市場、廟埕與夜市',
+    description: '早上先看市場，循人行道到城隍廟。留到傍晚可把晚餐排在文化路。',
+    places: [
+      { href: '/nearby/chiayi-east-market/', label: '東市場' },
+      { href: '/nearby/chiayi-city-god-temple/', label: '嘉義城隍廟' },
+      { href: '/nearby/wenhua-road-night-market/', label: '文化路夜市' },
+    ],
+  },
+];
 
 const faqs = [
   {
@@ -83,7 +120,7 @@ const gallery = [
 
   <section id="reviews" class="rating-band" aria-labelledby="reviews-title">
     <div class="site-shell">
-      <div class="eyebrow">GOOGLE 地圖用戶評價</div>
+      <div class="eyebrow">Google 地圖遊客評價</div>
       <h2 id="reviews-title" class="section-title">來自訪客的真實評分</h2>
       <div class="rating-summary">
         <div class="rating-badge">
@@ -104,7 +141,7 @@ const gallery = [
   <section id="weather" class="site-shell py-24 md:py-32 weather-section" aria-labelledby="weather-title">
     <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
       <div>
-        <div class="eyebrow">LIVE WEATHER · 即時天氣</div>
+        <div class="eyebrow">即時天氣</div>
         <h2 id="weather-title" class="section-title">出門前，先看蘭潭天色</h2>
       </div>
       <p class="section-copy lg:justify-self-end">天氣直接影響湖面光影與夜間舒適度。下方為蘭潭月影潭心所在地的即時氣溫、降水機率與未來一週趨勢，幫你判斷要不要帶傘、要不要多帶一件外套。</p>
@@ -118,7 +155,7 @@ const gallery = [
   <section class="site-shell py-24 md:py-32" aria-labelledby="story-title">
     <div class="grid items-center gap-10 lg:grid-cols-[0.92fr_1.08fr] lg:gap-16">
       <div>
-        <div class="eyebrow">ABOUT · 關於景點</div>
+        <div class="eyebrow">關於景點</div>
         <h2 id="story-title" class="section-title">關於蘭潭月影潭心</h2>
         <nav class="breadcrumb" aria-label="所在位置">蘭潭月影潭心 <span aria-hidden="true">›</span> 嘉義市 <span aria-hidden="true">›</span> 臺灣省 <span aria-hidden="true">›</span> 臺灣</nav>
         <p class="section-copy mt-6">歡迎來到蘭潭月影潭心，這裡即是「月影潭心」的核心景點，位於嘉義市東區的蘭潭風景區。作為嘉義東側湖畔的公共藝術地標，月影潭心是旅人走訪這片水域時的主要停留點。</p>
@@ -146,7 +183,7 @@ const gallery = [
   <section id="history" class="site-shell py-24 md:py-32" aria-labelledby="history-title">
     <div class="grid gap-12 lg:grid-cols-[0.75fr_1.25fr]">
       <div>
-        <div class="eyebrow">HISTORY &amp; LEGEND</div>
+        <div class="eyebrow">歷史與傳說</div>
         <h2 id="history-title" class="section-title">蘭潭與月影潭心的來歷</h2>
         <p class="section-copy mt-6">理解一處水域，先理解它與城市的關係。蘭潭不只是風景，也是嘉義城市發展與供水史上的重要角色。</p>
       </div>
@@ -171,7 +208,7 @@ const gallery = [
     <div class="site-shell">
       <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
         <div>
-          <div class="eyebrow">BEFORE YOU GO</div>
+          <div class="eyebrow">行前資訊</div>
           <h2 id="visit-title" class="section-title">先把最重要的事看完</h2>
         </div>
         <p class="section-copy lg:justify-self-end">這裡是開放式湖畔景點，沒有售票口與固定入場時段。夜間照明、水舞及公車班次可能調整，頁面以不容易過期的行前判斷為主。</p>
@@ -237,7 +274,7 @@ const gallery = [
   <section id="water-show" class="site-shell py-24 md:py-32" aria-labelledby="water-show-title">
     <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
       <div>
-        <div class="eyebrow">2026 FOUNTAIN · 音樂噴泉</div>
+        <div class="eyebrow">2026 音樂噴泉</div>
         <h2 id="water-show-title" class="section-title">蘭潭音樂噴泉時間與最新公告</h2>
       </div>
       <p class="section-copy lg:justify-self-end">月影潭心旁邊的蘭潭音樂噴泉是許多遊客順遊的重點。場次會隨季節調整，以下為目前公開的時段與近期狀態，出發前請以官方公告為準。</p>
@@ -270,7 +307,7 @@ const gallery = [
     <div class="site-shell">
       <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
         <div>
-          <div class="eyebrow">VISITOR SERVICES</div>
+          <div class="eyebrow">遊客服務</div>
           <h2 id="services-title" class="section-title">訪客服務與周邊設施</h2>
         </div>
         <p class="section-copy lg:justify-self-end">以下以「類型」說明周邊可取得的服務，不推薦特定店家，方便你依當下需求與預算自行判斷。實際營業與位置請以現場與官方資訊為準。</p>
@@ -291,7 +328,7 @@ const gallery = [
   <section id="transport" class="site-shell py-24 md:py-32" aria-labelledby="transport-title">
     <div class="grid gap-12 lg:grid-cols-[0.72fr_1.28fr]">
       <div>
-        <div class="eyebrow">GETTING THERE</div>
+        <div class="eyebrow">交通方式</div>
         <h2 id="transport-title" class="section-title">位置與如何前往月影潭心（嘉義市）</h2>
         <p class="section-copy mt-6">導航時請直接開啟「蘭潭月影潭心」Google 地圖地點頁面，不要只搜尋「蘭潭」，以免停在距離較遠的湖岸入口。</p>
         <a class="secondary-button mt-7 no-underline" href={mapsURL} target="_blank" rel="noreferrer">開啟 Google 地圖 <span aria-hidden="true">↗</span></a>
@@ -368,7 +405,7 @@ const gallery = [
   <section id="season" class="site-shell py-24 md:py-32" aria-labelledby="season-title">
     <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
       <div>
-        <div class="eyebrow">SEASONAL STRATEGY</div>
+        <div class="eyebrow">四季遊覽建議</div>
         <h2 id="season-title" class="section-title">按季節安排你的蘭潭行</h2>
       </div>
       <p class="section-copy lg:justify-self-end">下表整理嘉義地區常年氣候與蘭潭水域的觀察經驗，協助你判斷水位、能見度與生物活動。實際天氣請以即時預報與官方警戒為準。</p>
@@ -418,7 +455,7 @@ const gallery = [
     <div class="site-shell">
       <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
         <div>
-          <div class="eyebrow">SUGGESTED ROUTES</div>
+          <div class="eyebrow">建議路線</div>
           <h2 id="routes-title" class="section-title">推薦遊覽路線</h2>
         </div>
         <p class="section-copy lg:justify-self-end">提供半日與全日兩種通用節奏，以及依出行組成調整的三種路線，方便你直接套用或微調。</p>
@@ -482,7 +519,7 @@ const gallery = [
     <div class="site-shell">
       <div class="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
         <div>
-          <div class="eyebrow">YOUR LOCAL PLAN</div>
+          <div class="eyebrow">行程規劃</div>
           <h2 id="plan-title" class="section-title">把想去的點收進本機清單</h2>
         </div>
         <div class="lg:justify-self-end">
@@ -505,7 +542,7 @@ const gallery = [
   <section id="gallery" class="site-shell py-24 md:py-32" aria-labelledby="gallery-title">
     <div class="mb-12 grid gap-6 lg:grid-cols-2 lg:items-end">
       <div>
-        <div class="eyebrow">PHOTO WALL</div>
+        <div class="eyebrow">實景照片</div>
         <h2 id="gallery-title" class="section-title">蘭潭不是一種藍</h2>
       </div>
       <p class="section-copy lg:justify-self-end">點擊照片可放大。所有圖片已下載到專案並轉為 WebP，不在訪客瀏覽時調用第三方圖床。</p>
@@ -535,7 +572,7 @@ const gallery = [
     <div class="site-shell">
       <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
         <div>
-          <div class="eyebrow">NEARBY FOOD</div>
+          <div class="eyebrow">周邊美食</div>
           <h2 id="food-title" class="section-title">周邊美食，留給嘉義的味道</h2>
         </div>
         <p class="section-copy lg:justify-self-end">湖區本身不是密集商圈，最穩妥的安排是先在市區吃，或看完夜景後回到文化路一帶。以下以品類規劃，不綁定容易變動的店家營業時間。</p>
@@ -550,26 +587,27 @@ const gallery = [
   </section>
 
   <section id="nearby" class="site-shell py-24 md:py-32" aria-labelledby="nearby-title">
-    <div class="grid gap-12 lg:grid-cols-[0.75fr_1.25fr]">
-      <div>
-        <div class="eyebrow">AROUND LANTAN</div>
-        <h2 id="nearby-title" class="section-title">月影潭心周邊地標與景點</h2>
-        <p class="section-copy mt-6">不要把月影潭心當成孤立打卡點。它更適合成為嘉義東側自然與城市文化路線的最後一站，周邊包含{nearbyLandmark1}與{nearbyLandmark2}等可串聯的地標。</p>
-      </div>
-      <div class="grid gap-4 sm:grid-cols-2">
-        <article class="info-card"><div class="info-label">湖畔</div><h3 class="info-value">蘭潭音樂噴泉</h3><p class="mt-3 leading-7 text-white/60">與月影潭心相鄰，適合在同一時段等候夜間水景；場次先查官方公告。</p></article>
-        <article class="info-card"><div class="info-label">自然</div><h3 class="info-value">蘭潭後山步道</h3><p class="mt-3 leading-7 text-white/60">林蔭、坡道與城市近郊視野兼具，建議白天前往並準備飲水。</p></article>
-        <article class="info-card"><div class="info-label">城市綠地</div><h3 class="info-value">嘉義公園・射日塔</h3><p class="mt-3 leading-7 text-white/60">可先逛嘉義公園，再向東前往蘭潭，將城市歷史與湖景排在一起。</p></article>
-        <article class="info-card"><div class="info-label">木造街區</div><h3 class="info-value">檜意森活村</h3><p class="mt-3 leading-7 text-white/60">適合上午或午後拍木造建築，傍晚再移動到月影潭心看點燈。</p></article>
-      </div>
+    <h2 id="nearby-title" class="section-title">月影潭心周邊遊覽</h2>
+    <p class="section-copy mt-5 max-w-3xl">依想走的地形和時段選一組景點，出發前先看入口與步行動線。</p>
+    <div class="mt-10 grid gap-4 sm:grid-cols-2">
+      {nearbyTrips.map(({ title, description, places }) => (
+        <article class="info-card">
+          <h3 class="info-value">{title}</h3>
+          <p class="mt-3 leading-7 text-white/65">{description}</p>
+          <ul class="relative z-10 mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            {places.map(({ href, label }) => <li><a class="underline underline-offset-4" href={href}>{label} ↗</a></li>)}
+          </ul>
+        </article>
+      ))}
     </div>
+    <a class="secondary-button mt-8 inline-flex no-underline" href="/nearby/">更多周邊專頁 ↗</a>
   </section>
 
   <section id="guides" class="border-y border-white/10 bg-[#10251f] py-24 md:py-32" aria-labelledby="guides-title">
     <div class="site-shell">
       <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
         <div>
-          <div class="eyebrow">DEEP GUIDES · 深入指南</div>
+          <div class="eyebrow">深入指南</div>
           <h2 id="guides-title" class="section-title">出發前，先看這幾頁</h2>
         </div>
         <p class="section-copy lg:justify-self-end">把最容易影響行程的資訊拆成獨立專頁：開放時間、音樂噴泉水舞、交通停車與夜景拍照。每頁都有可核對的細節與常見問答。</p>
@@ -599,7 +637,7 @@ const gallery = [
     <div class="site-shell">
       <div class="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
         <div>
-          <div class="eyebrow">SOUVENIR CARD</div>
+          <div class="eyebrow">旅行紀念卡</div>
           <h2 id="card-title" class="section-title">把你看到的光，做成景點紀念卡</h2>
         </div>
         <div class="glass-panel rounded-2xl p-5 text-sm leading-7 text-white/65">
@@ -664,7 +702,7 @@ const gallery = [
   <section id="responsibility" class="site-shell py-24 md:py-32" aria-labelledby="responsibility-title">
     <div class="grid gap-12 lg:grid-cols-[0.75fr_1.25fr]">
       <div>
-        <div class="eyebrow">CONSERVATION</div>
+        <div class="eyebrow">環境維護</div>
         <h2 id="responsibility-title" class="section-title">湖岸保育與訪客責任</h2>
         <p class="section-copy mt-6">蘭潭是嘉義重要的水源與生態場域。把這片水域留給下一代，靠的是每位訪客的小動作。</p>
       </div>
@@ -692,7 +730,7 @@ const gallery = [
   <section id="faq" class="site-shell py-24 md:py-32" aria-labelledby="faq-title">
     <div class="grid gap-12 lg:grid-cols-[0.68fr_1.32fr]">
       <div>
-        <div class="eyebrow">FAQ</div>
+        <div class="eyebrow">常見問答</div>
         <h2 id="faq-title" class="section-title">常見問答</h2>
         <p class="section-copy mt-6">景點為開放式公共空間；遇到維護、極端天氣或活動管制時，以現場及嘉義市官方資訊為準。</p>
       </div>
@@ -708,7 +746,7 @@ const gallery = [
   </section>
 
   <section id="sources" class="site-shell py-24 md:py-32 sources" aria-labelledby="sources-title">
-    <div class="eyebrow">SOURCES · 資料來源</div>
+    <div class="eyebrow">資料來源</div>
     <h2 id="sources-title" class="section-title">資料來源與引用</h2>
     <ul class="sources-list">
       <li>

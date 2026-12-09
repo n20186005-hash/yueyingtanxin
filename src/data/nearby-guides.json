@@ -1,0 +1,1707 @@
+[
+  {
+    "id": 58,
+    "slug": "chiayi-old-prison",
+    "name": "國定古蹟嘉義舊監獄",
+    "focus": "從放射狀舍房理解一座國定古蹟",
+    "address": "嘉義市東區維新路140號",
+    "latitude": 23.48619,
+    "longitude": 120.45869,
+    "map": "https://www.google.com/maps?cid=15440016010631614987",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "從維新路140號辨認舊監獄圍牆及灰白正門，由維新路側進場。林森東路另有側門，參觀優先走維新路正門。"
+      },
+      {
+        "question": "舊監獄和現役監獄怎麼分？",
+        "answer": "參觀的是維新路的歷史建築群。1994年監獄遷往鹿草，勿把現役機關設成景點導航。"
+      },
+      {
+        "question": "第一次先看什麼？",
+        "answer": "留意中央台與向外分出的舍房。由空間關係理解管理視線，比只看一間牢房更容易掌握格局。"
+      },
+      {
+        "question": "為什麼工場與舍房挑高？",
+        "answer": "官方建築介紹把挑高、氣窗與通風、採光及防潮連在一起。可比較不同用途的空間怎樣處理光線。"
+      },
+      {
+        "question": "可以操作展示物嗎？",
+        "answer": "依館方參觀規則，只有明示可觸摸或可體驗者才可操作。櫃內器物從展示區外觀察。"
+      },
+      {
+        "question": "舊監與宿舍聚落是一個入口嗎？",
+        "answer": "管理處分開介紹監區和舊監宿舍。若要兼訪木造宿舍，應另外核對可進場的空間與入口。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000058"
+      },
+      {
+        "label": "法務部矯正署｜嘉義舊監獄",
+        "url": "https://cyop.mjac.moj.gov.tw/"
+      },
+      {
+        "label": "法務部矯正署｜舊監宿舍聚落",
+        "url": "https://cyop.mjac.moj.gov.tw/1281199/1283948/1291470/1292038/post"
+      },
+      {
+        "label": "文化資產局｜舊監獄再利用計畫",
+        "url": "https://data.boch.gov.tw/upload/file/2023-06-19/8a6a244b-2892-4432-800a-dcb7ae603068/%E5%98%89%E7%BE%A9%E8%88%8A%E7%9B%A3%E8%A3%9C%E5%85%85%E4%BF%AE%E5%BE%A9%E5%86%8D%E5%88%A9%E7%94%A8%E8%A8%88%E7%95%AB.pdf#page=196"
+      }
+    ],
+    "visit": "管理機關列週二至週日09:00至17:00免費開放，16:40最後入場。部分民俗節日與臨時休館另有公告，定時導覽請以館方當日資訊為準。",
+    "photo": {
+      "path": "/images/nearby/chiayi-old-prison.jpg",
+      "width": 960,
+      "height": 651,
+      "credit": "Malcolm Koo（Mk2010）",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiayi_Old_Prison,_Chiayi_City_(Taiwan).jpg",
+      "alt": "嘉義舊監獄舍房外牆、編號與窗格的歷史照片"
+    }
+  },
+  {
+    "id": 64,
+    "slug": "chiayi-art-museum",
+    "name": "嘉義市立美術館",
+    "focus": "一次看懂老公賣局與當代美術館",
+    "address": "嘉義市西區廣寧街101號",
+    "latitude": 23.47681,
+    "longitude": 120.44069,
+    "map": "https://www.google.com/maps?cid=10180495778035012720",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "從廣寧街101號一側進入中庭，再找美術館入口。中山路可看到舊公賣局立面，走到廣寧街側再入館。"
+      },
+      {
+        "question": "古蹟棟原本做什麼？",
+        "answer": "1936年興建的原公賣局分局曾管理區域菸酒專賣。今天觀展時仍可從弧形轉角看出辦公建築的歷史。"
+      },
+      {
+        "question": "哪些立面細節容易看？",
+        "answer": "從公共通行處看連續水平窗帶、圓弧轉角與面磚。三者合看比只拍館名更能留下建築特徵。"
+      },
+      {
+        "question": "館內木構與木都有何關係？",
+        "answer": "改建使用集成材構件與木質結構工法。可把老磚造外觀與當代大廳的梁柱對照著看。"
+      },
+      {
+        "question": "有特定展覽想看怎麼安排？",
+        "answer": "到美術館官網點選當期展覽，確認展期、展區和入場規則，再決定從哪一棟開始。"
+      },
+      {
+        "question": "與舊酒廠文創園區怎麼分？",
+        "answer": "嘉美館的重點是視覺藝術展覽與公賣局分局建築。若旅遊重點為酒廠產業遺構，另查文創園區入口與開放。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000064"
+      },
+      {
+        "label": "嘉義市立美術館｜展覽與行前資訊",
+        "url": "https://chiayiartmuseum.chiayi.gov.tw/"
+      },
+      {
+        "label": "建築師公會全國聯合會｜館舍入口設計",
+        "url": "https://www.jca.org.tw/upload_files/book_file/20210803003/original/221102144748626367.pdf#page=92"
+      }
+    ],
+    "visit": "以嘉美館官方網站查當期展覽。想專程看古蹟棟或某項展覽，先確定場域與展期。",
+    "photo": {
+      "path": "/images/nearby/chiayi-art-museum.jpg",
+      "width": 960,
+      "height": 639,
+      "credit": "嘉義市政府",
+      "license": "政府網站資料開放宣告",
+      "licenseURL": "https://commons.wikimedia.org/wiki/File:Chiayi_Art_Museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiayi_Art_Museum.jpg",
+      "alt": "嘉義市立美術館玻璃立面及相接館舍"
+    }
+  },
+  {
+    "id": 15,
+    "slug": "hinoki-village",
+    "name": "檜意森活村",
+    "focus": "沿林森東路看木造官舍聚落",
+    "address": "嘉義市東區共和路356巷3號",
+    "latitude": 23.48619,
+    "longitude": 120.45406,
+    "map": "https://www.google.com/maps?cid=10497536504778918538",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "以共和路356巷3號定位，林鐵管理處列林森東路與忠孝路口可到園區，再沿園區路牌進入要看的館舍。共和路370號也見於官方資料，是同一園區的另一定位。"
+      },
+      {
+        "question": "只想看建築，從哪個概念開始？",
+        "answer": "把園區看成林業人員的居住地，觀察房舍、庭院及街道如何相接，再選想進入的空間。"
+      },
+      {
+        "question": "園區有南北兩個部分嗎？",
+        "answer": "市政府資料以林森東路兩側描述園區，職員宿舍和高階官舍曾位於不同範圍。跨路時依行人號誌過街。"
+      },
+      {
+        "question": "一心二葉館可以當定位線索嗎？",
+        "answer": "用它辨認北側園區；想加逛室內時，由館門的當日活動牌挑選停留項目。"
+      },
+      {
+        "question": "檜木建築是新造的主題布景嗎？",
+        "answer": "園區由歷史宿舍群修復而來。觀察木構房舍及庭院之間的尺度時，可把修復後的新使用和昔日居住所需分開看。"
+      },
+      {
+        "question": "與北門驛怎麼取捨？",
+        "answer": "北門驛重點是林鐵木造站房，森活村適合慢看居住聚落。只剩短暫停留時，可依建築偏好選一處，不用逐間逛店。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000015"
+      },
+      {
+        "label": "林業保育署｜阿里山林業村暨檜意森活村",
+        "url": "https://recreation.forest.gov.tw/Forestry/CP?typ_id=0900021"
+      },
+      {
+        "label": "林鐵管理處｜檜意森活村交通",
+        "url": "https://afrch.forest.gov.tw/0000271"
+      }
+    ],
+    "visit": "林業保育署列園區每日10:00至18:00，開放區免費。各店鋪、特展與整修館舍使用自己的規定，若專程到一間官舍，出發前可先查園方最新公告。",
+    "photo": {
+      "path": "/images/nearby/hinoki-village.jpg",
+      "width": 960,
+      "height": 224,
+      "credit": "Malcolm Koo（Mk2010）",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_the_Hinoki_Village%2C_Chiayi_City_%28Taiwan%29.jpg",
+      "alt": "從街道望向檜意森活村木造房舍的全景"
+    }
+  },
+  {
+    "id": 19,
+    "slug": "chiayi-municipal-museum",
+    "name": "嘉義市立博物館",
+    "focus": "從城市記憶走到交趾陶",
+    "address": "嘉義市東區忠孝路275-1號",
+    "latitude": 23.48719,
+    "longitude": 120.45169,
+    "map": "https://www.google.com/maps?cid=17528431443354687304",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "從忠孝路275-1號找嘉義市立博物館館舍，依館名指標進一樓。忠孝路275號是文化局地址，與博物館門牌分開。"
+      },
+      {
+        "question": "親子參觀先看哪裡？",
+        "answer": "官方資料將一樓兒童廳定位為遊戲探索空間。先查場次、適用年齡與入場規則，再安排其他樓層。"
+      },
+      {
+        "question": "第一次了解諸羅，先看哪個展區？",
+        "answer": "二樓常設展主題是嘉義城市歷史與生活。想建立背景再走市區古蹟，可以從這個展區開始。"
+      },
+      {
+        "question": "在哪裡認識交趾陶？",
+        "answer": "資料列三樓以廟尪仔及寺廟建築上的工藝為題。把它當成博物館內的展區，開放狀態要看館方當日公告。"
+      },
+      {
+        "question": "這裡和嘉美館有何差別？",
+        "answer": "市立博物館以城市史、生活與工藝為重，嘉美館聚焦視覺藝術。時間有限時先選想看的展覽主題。"
+      },
+      {
+        "question": "下雨天可怎麼規劃？",
+        "answer": "將想看的室內展區排在前面。若與鄰近製材所搭配，另查戶外場域開放，不必為了湊行程在雨中久留。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000019"
+      },
+      {
+        "label": "嘉義市國際藝術紀錄影展｜館舍路線",
+        "url": "https://ciadff.chiayi.gov.tw/document/2018CIADFF_%E6%89%8B%E5%86%8A.pdf#page=65"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/chiayi-municipal-museum.jpg",
+      "width": 1280,
+      "height": 960,
+      "credit": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%B8%82%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8_Jiayi_Municipal_Museum_-_panoramio_%281%29.jpg",
+      "alt": "2015年嘉義市立博物館周圍步道與館舍外觀"
+    }
+  },
+  {
+    "id": 20,
+    "slug": "sun-shooting-tower",
+    "name": "射日塔",
+    "focus": "把入塔觀景和公園散步分開安排",
+    "address": "嘉義市東區公園街46號",
+    "latitude": 23.48131,
+    "longitude": 120.46906,
+    "map": "https://www.google.com/maps?cid=8292132840157317169",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "先進嘉義公園，沿公園街46號方向的園內開放步道找塔身。整修期間走到可看見塔身的步道位置，隔著圍籬看外觀。"
+      },
+      {
+        "question": "塔就在嘉義公園裡嗎？",
+        "answer": "射日塔是公園內有獨立入口的觀景設施。只想看塔時，導航選塔所在的公園街一側並核對園內路標。"
+      },
+      {
+        "question": "外觀有哪些特徵？",
+        "answer": "可先看圓柱塔身及以市花豔紫荊為意象的頂部，沿入口觀察雲豹銅雕。"
+      },
+      {
+        "question": "底層是什麼空間？",
+        "answer": "底層是忠烈祠。塔的觀景用途位於上層；修繕期間只能由開放的公園步道觀察建築。"
+      },
+      {
+        "question": "想瞭解射日塔為何由兩片塔身構成，從哪個角度看？",
+        "answer": "沿步道找兩片柱狀量體彼此分開的方向，從遠處先看直線開口和市花造型，再把視線移向塔底忠烈祠。"
+      },
+      {
+        "question": "帶小孩來看塔要走到哪裡折返？",
+        "answer": "先以公園入口水景作起點，沿開放步道走到能看清塔頂的一側；遇圍籬就折返，另留時間逛公園。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000020"
+      },
+      {
+        "label": "交通部觀光署｜射日塔及入口辨識",
+        "url": "https://www.tad.gov.tw/m1.aspx?id=8990&sNo=0001117"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/sun-shooting-tower.jpg",
+      "width": 960,
+      "height": 1280,
+      "credit": "Cloudcolors",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:TW_Chiayi_sun-shooting_tower_20051008.jpg",
+      "alt": "2005年所攝的射日塔圓柱塔身與入口"
+    }
+  },
+  {
+    "id": 51,
+    "slug": "chiayi-historical-relics-museum",
+    "name": "嘉義市史蹟資料館",
+    "focus": "從神社附屬館所認識昭和年代木構",
+    "address": "嘉義市東區公園街42號",
+    "latitude": 23.48119,
+    "longitude": 120.46769,
+    "map": "https://www.google.com/maps?cid=4092553451150278907",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "由嘉義公園內公園街42號的昭和十八 J18 標示辨認木造館舍。先到館舍前院，再看當日入館指引；公園街46號則是射日塔。"
+      },
+      {
+        "question": "兩座館舍原本是什麼？",
+        "answer": "齋館供祭祀前準備，社務所處理神社行政，兩棟由通廊相接。先分清用途再看建築分布。"
+      },
+      {
+        "question": "如何在外面看屋頂？",
+        "answer": "官方描述為入母屋式，從允許通行的位置可留意上段與下段坡面的變化，再看屋簷與通廊如何接合。"
+      },
+      {
+        "question": "館舍哪一部分呈現書院造？",
+        "answer": "紙拉門、外廊與天花板是辨識線索。實際能否內觀或需脫鞋，以現場規則為準。"
+      },
+      {
+        "question": "公園、史蹟資料館和射日塔怎麼選？",
+        "answer": "公園適合戶外散步，資料館看木造館舍與地方史；射日塔整修期間在公園開放步道看塔身。下雨時把能入館的時段排在前面。"
+      },
+      {
+        "question": "舊資料寫的展覽現在一定看得到嗎？",
+        "answer": "建築定位可沿用歷史資料，展售、導覽和內部可參觀區則會改。計畫進館前，先查當期營運公告。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000051"
+      },
+      {
+        "label": "文化資產局｜原嘉義神社附屬館所",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19981015000002"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/chiayi-historical-relics-museum.jpg",
+      "width": 960,
+      "height": 720,
+      "credit": "阿道",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiayi_City_Historical_Relic_Museum-01.2024-03-28.jpg",
+      "alt": "2024年嘉義市史蹟資料館木造館舍前的入口"
+    }
+  },
+  {
+    "id": 26,
+    "slug": "chiayi-arboretum",
+    "name": "嘉義樹木園",
+    "focus": "在嘉義公園東北側看林業試驗留下的樹群",
+    "address": "嘉義市東區王田里山子頂270號",
+    "latitude": 23.48394,
+    "longitude": 120.46781,
+    "map": "https://www.google.com/maps?cid=14472399272745910038",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "林試所導覽圖標示多處出入口，北側臨民權路；地圖上的山子頂270號是園區定位。園方已公告步道及出入口分區整修，出發前確認最新通行入口並遵循現場圍設。"
+      },
+      {
+        "question": "樹木園與嘉義公園是同一處嗎？",
+        "answer": "兩處相鄰，樹木園在公園東北側，以林業種植及試驗歷史為主。先確認園方入口，不把公園主入口當成到達點。"
+      },
+      {
+        "question": "這裡以前為何栽培橡膠樹？",
+        "answer": "園區最初用於橡膠苗木生產與試驗，後來擴及熱帶經濟樹種。使用現場標牌理解外來樹種與產業的關聯。"
+      },
+      {
+        "question": "要怎麼看群狀栽植？",
+        "answer": "若相關步道當日可通行，可選一群外形相近的樹，先看冠層和樹幹，再用標牌比對名稱。"
+      },
+      {
+        "question": "林場風清是什麼？",
+        "answer": "它是嘉義八景之一的題記。看到石碑時可把它和作為試驗場的森林景觀一起理解。"
+      },
+      {
+        "question": "能順手採集植物嗎？",
+        "answer": "以觀察和拍照記錄即可。樹木園承擔研究與保存功能，不把種子、葉片或枝條帶走。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000026"
+      },
+      {
+        "label": "林業試驗所｜嘉義樹木園導覽圖",
+        "url": "https://ws.tfri.gov.tw/001/Upload/OldFile/files/Ext_211.pdf#page=21"
+      },
+      {
+        "label": "林業試驗所｜分區封閉及出入口整修",
+        "url": "https://www.tfri.gov.tw/News_Content.aspx?_CSN=16&n=7495&s=35235"
+      }
+    ],
+    "visit": "林業試驗所已公告分區整修，範圍包含主要步道及出入口。出發前查最新開放路段，依現場圍設通行。",
+    "photo": {
+      "path": "/images/nearby/chiayi-arboretum.jpg",
+      "width": 3264,
+      "height": 2448,
+      "credit": "Outlookxp",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E6%A4%8D%E7%89%A9%E5%9C%92%E6%9E%97%E9%81%93%E8%88%87%E6%9E%97%E5%A0%B4%E9%A2%A8%E6%B8%85%E7%A2%91.jpg",
+      "alt": "嘉義樹木園林道旁的林場風清題碑"
+    }
+  },
+  {
+    "id": 45,
+    "slug": "beixianghu-park",
+    "name": "北香湖公園",
+    "focus": "沿湖看北香秋荷的城市記憶",
+    "address": "嘉義市西區文化路600號一帶",
+    "latitude": 23.49356,
+    "longitude": 120.44456,
+    "map": "https://www.google.com/maps?cid=6974343197047885458",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "可從文化路往北香湖公園，Google 地圖主條目在文化路600號；若從友愛路一帶步行，可先用北香湖公園（友愛路口）YouBike 點辨認方位，再依現場步道路口進園。"
+      },
+      {
+        "question": "北香湖公園的名稱從何而來？",
+        "answer": "市府以重現諸羅八景之一北香秋荷作為景觀構想。看湖景時可留意這是歷史意象，賞花依季節與現況。"
+      },
+      {
+        "question": "短停看湖還是走完公園？",
+        "answer": "園區範圍大，短停可以把湖岸與松風亭當重點。草坡或樹林可另留一段時間，不必全走。"
+      },
+      {
+        "question": "有櫻花就一定能看到花嗎？",
+        "answer": "官方資料提到櫻花林是配置之一，花況受季節和維護影響。若是專程賞花，先查當期公告。"
+      },
+      {
+        "question": "步行會與哪片綠地相接？",
+        "answer": "市府把博愛公園及埤子頭植物園納入周圍綠地脈絡。跨區時先看園圖和路口，不以綠地相鄰保證入口直通。"
+      },
+      {
+        "question": "帶孩子在草坡玩要注意什麼？",
+        "answer": "草坡可作為開闊活動區。保持與湖岸、階差的距離，下雨後依地面濕滑狀況改在平坦路段停留。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000045"
+      },
+      {
+        "label": "政府 iTaiwan 公開資料｜北香湖公園文化路、友愛路側定位",
+        "url": "https://itaiwan.gov.tw/ITaiwanHotspotQuery/ConditionalQuery?Area=&City=%E5%98%89%E7%BE%A9%E5%B8%82&KeyWord=&Ministry=&Type=1&page=5"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/beixianghu-park.jpg",
+      "width": 2704,
+      "height": 1521,
+      "credit": "Malcolm Koo（Mk2010）",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiayi_City_Forestry_Culture_Public_Park_%28Taiwan%29.jpg",
+      "alt": "北香湖水面與林業文化公園岸邊"
+    },
+    "alternateMaps": [
+      {
+        "label": "友愛路口 YouBike 地圖",
+        "url": "https://www.google.com/maps?cid=12873343797901146136"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "wenhua-road-night-market",
+    "name": "文化路夜市",
+    "focus": "用交會路口安排嘉義文化路晚餐",
+    "address": "嘉義市西區文化路",
+    "latitude": 23.47956,
+    "longitude": 120.44969,
+    "map": "https://www.google.com/maps?cid=6163556499327096060",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "從中山路與文化路的中央噴水池圓環一帶，沿文化路向南逛。Google 地圖另有靠文化公園的南端夜市條目，會合時約定哪個街口。"
+      },
+      {
+        "question": "文化路夜市和東市場一樣嗎？",
+        "answer": "這一站是文化路夜間商圈，東市場是不同街區的公有零售市場。想傍晚逛街與想看傳統早市，應分開安排。"
+      },
+      {
+        "question": "先怎麼選小吃？",
+        "answer": "先找火雞肉飯或傳統春捲，沿街再選豆花等甜品。若想專程買一攤，出門時先看店家營業時間。"
+      },
+      {
+        "question": "遇到人多怎麼會合？",
+        "answer": "先約文化路與一條有清楚路牌的交會街口，逛街中途分開可回同一點，避免在攤前巷道長時間等候。"
+      },
+      {
+        "question": "有飲食限制怎麼選？",
+        "answer": "選購前先向店家確認湯底、醬料與共用油鍋。口味名稱或外觀無法判定是否含花生、肉湯或其他配料。"
+      },
+      {
+        "question": "和蘭潭夜景怎麼排？",
+        "answer": "若湖畔停留要配合當日水舞或天色，先確認湖區資訊，再查回市區交通。夜市用餐留時段彈性，各店收攤有別。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000032"
+      },
+      {
+        "label": "2026嘉義市國際管樂節｜街區位置圖",
+        "url": "https://klctb-ws.klcg.gov.tw/Download.ashx?n=MjAyNuWYiee%2BqeW4guWci%2Bmam%2BeuoeaoguevgF%2FkuK3mlofmkbrpoIEucGRm&u=LzAwMS9VcGxvYWQvNDQxL3JlbGZpbGUvMTI1NzUvMTkxNjcvZjNmNjFlZDEtYzgxNi00MWQ3LWI2NmMtOTc4NDg4OTM5NGFhLnBkZg%3D%3D#page=2"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/wenhua-road-night-market.jpg",
+      "width": 1280,
+      "height": 960,
+      "credit": "Pbdragonwang",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E6%96%87%E5%8C%96%E8%B7%AF%E5%A4%9C%E5%B8%82.jpg",
+      "alt": "2013年嘉義文化路夜市街景"
+    },
+    "alternateMaps": [
+      {
+        "label": "文化公園側夜市地圖",
+        "url": "https://www.google.com/maps?cid=10705305762290683593"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "slug": "chiayi-east-market",
+    "name": "嘉義市東公有零售市場",
+    "focus": "在老市場看嘉義日常與木構棚架",
+    "address": "嘉義市東區忠孝路與光彩街口",
+    "latitude": 23.47867,
+    "longitude": 120.45449,
+    "map": "https://www.google.com/maps?cid=11448582673988147931",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "從忠孝路與光彩街口往市場內的攤道走，找指定店家時再查攤位所在道路。地圖條目定位整個市場，老市場木造館舍也可從忠孝路側辨認。"
+      },
+      {
+        "question": "東市場為什麼也叫草市？",
+        "answer": "市府資料將其和山區農民把蔬果運到市區販售的歷史相連。如今可從生鮮與熟食並存理解這座市場的角色。"
+      },
+      {
+        "question": "從哪側找市場？",
+        "answer": "同行者從不同方向到市場，可約在忠孝路、公明路或光彩街側的同一處門口，傳街名與招牌方便會合。"
+      },
+      {
+        "question": "外觀和內部有什麼值得看？",
+        "answer": "原市場以檜木和挑高結構著稱，後來部分增建。走同意通行的通道時抬頭看木構與後期材料的交界。"
+      },
+      {
+        "question": "想喝湯或吃米糕應怎麼排？",
+        "answer": "把熟食當作短停，不用預設每一攤全天供應。希望吃特定攤位時，另查當日營業及售完情況。"
+      },
+      {
+        "question": "如何連到老城古蹟？",
+        "answer": "市府資料把東市場與城隍廟等舊城景點並列。可先吃早餐再走古蹟，維持攤位通行與參拜動線。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000071"
+      },
+      {
+        "label": "交通部觀光署｜嘉義市旅遊地圖",
+        "url": "https://www.tad.gov.tw/att/travelCenter/10152.pdf#page=2"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/chiayi-east-market.jpg",
+      "width": 960,
+      "height": 1280,
+      "credit": "Husky221",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%B8%82%E6%9D%B1%E5%B8%82%E5%A0%B4.jpg",
+      "alt": "2022年拍攝的嘉義東市場內部"
+    }
+  },
+  {
+    "id": 53,
+    "slug": "chiayi-city-god-temple",
+    "name": "國定古蹟嘉義城隍廟",
+    "focus": "從藻井、匾額與街屋格局看國定古蹟",
+    "address": "嘉義市東區吳鳳北路168號",
+    "latitude": 23.47844,
+    "longitude": 120.45406,
+    "map": "https://www.google.com/maps?cid=4930083161119714020",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "從吳鳳北路168號辨認城隍廟牌樓和廟埕，由臨街正面進入；鄰近東市場的攤道是另一處動線。"
+      },
+      {
+        "question": "第一次來可以先看哪一殿？",
+        "answer": "沿廟方開放動線，先由入口辨認三川殿，再在不擋香客的位置觀察拜殿與正殿的空間次序。"
+      },
+      {
+        "question": "八卦藻井要到哪找？",
+        "answer": "市府資料指出拜殿設有八卦藻井。可在允許停留的地方抬頭看木構，避免站在參拜主線拍照。"
+      },
+      {
+        "question": "古匾為什麼值得看？",
+        "answer": "廟內保存清領時期的匾額與石碑，包含臺洋顯佑匾。閱讀現場說明有助於區分器物年代與今存殿宇的年代。"
+      },
+      {
+        "question": "交趾陶在哪個位置？",
+        "answer": "官方介紹辨認拜殿兩側水車堵的作品。看完左右對照後再細看人物與構圖，避免倚靠或碰觸牆面。"
+      },
+      {
+        "question": "逛廟要和東市場排在一起嗎？",
+        "answer": "兩處可作舊城的不同停留點。如遇法會，依廟方指引留出儀式空間，再按市場各攤營業狀況安排用餐。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000053"
+      },
+      {
+        "label": "臺南市文化資產管理處｜嘉義城隍廟交通資料",
+        "url": "https://tmach-culture.tainan.gov.tw/warehouse/6C985ED0-A75B-4636-A25C-B16D4D49A61A/8037BCEE-B723-40E6-95F6-26EAB6AFCFBD.pdf#page=7"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/chiayi-city-god-temple.jpg",
+      "width": 960,
+      "height": 640,
+      "credit": "Mk2010",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiayi_Cheng_Huang_%28City_God%29_Temple%2C_Pailou_%28Arch%29_%28Taiwan%29.jpg",
+      "alt": "嘉義城隍廟牌樓與屋頂裝飾"
+    }
+  },
+  {
+    "id": 52,
+    "slug": "renwu-temple",
+    "name": "嘉義仁武宮",
+    "focus": "找保生大帝信仰與潘麗水門神",
+    "address": "嘉義市東區北榮街54號",
+    "latitude": 23.48156,
+    "longitude": 120.45081,
+    "map": "https://www.google.com/maps?cid=14214053082381515146",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "走北榮街54號的廟埕，從正面的三川殿入內。用北榮街門牌和完整廟名辨識，避免選到鄰近的城隍廟。"
+      },
+      {
+        "question": "仁武宮主祀哪位神明？",
+        "answer": "主祀保生大帝。廟名與曾調駐諸羅的仁武鎮官兵有關，可先由這段歷史理解地方信仰。"
+      },
+      {
+        "question": "門神是誰畫的？",
+        "answer": "嘉義市資料指向潘麗水所繪門神。參觀以現場可見的門板為準，儀式期間給香客留出動線。"
+      },
+      {
+        "question": "怎麼區分修建年代？",
+        "answer": "廟宇歷經日治時期變動與戰後重建。可比較正殿中木柱和後來的水泥構件，理解它不是單一年代的建築。"
+      },
+      {
+        "question": "有哪一件文物可辨識？",
+        "answer": "官方介紹記錄有道光三十年的石香爐。看現場標示及位置即可，不需移動器物確認年代。"
+      },
+      {
+        "question": "跟城隍廟參觀重點有何不同？",
+        "answer": "仁武宮以保生大帝與門神彩繪為重，城隍廟則可重點看藻井、古匾及城隍信仰。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000052"
+      },
+      {
+        "label": "文化資產局｜嘉義仁武宮主要入口",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/19980430000001"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/renwu-temple.jpg",
+      "width": 1280,
+      "height": 831,
+      "credit": "Mk2010",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiayi_Jen-Wu_Temple_%28Taiwan%29_01.jpg",
+      "alt": "嘉義仁武宮夜間正面"
+    }
+  },
+  {
+    "id": 8,
+    "slug": "jiuhua-dizang-temple",
+    "name": "九華山地藏庵",
+    "focus": "分辨嘉義地藏庵的殿堂與參拜動線",
+    "address": "嘉義市東區民權路255號",
+    "latitude": 23.48319,
+    "longitude": 120.45631,
+    "map": "https://www.google.com/maps?cid=6542559255215131230",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "沿民權路到255號的九華山地藏庵，從臨民權路的廟前一側到訪。到廟埕後再看地藏王菩薩殿及各樓層的現場標示。"
+      },
+      {
+        "question": "主殿供奉誰？",
+        "answer": "地藏庵正殿主祀地藏王菩薩。第一次到訪可從主殿看起，再依現場牌示了解其他殿堂。"
+      },
+      {
+        "question": "大雄寶殿和大悲殿如何區別？",
+        "answer": "官方資料記錄大雄寶殿主祀釋迦牟尼佛，大悲殿主祀觀世音。先看殿名再決定是否前往，不需逐殿走遍。"
+      },
+      {
+        "question": "有特定文昌祈願要去哪裡？",
+        "answer": "市府資料提到前庭設有文昌殿。若有參拜需要，依當日殿堂標示和廟方說明準備。"
+      },
+      {
+        "question": "想看傳統工藝要留意什麼？",
+        "answer": "市府提到鎮殿地藏像與十殿閻羅像等舊物。工藝歸屬有傳說成分，現場從允許停留的位置觀看即可。"
+      },
+      {
+        "question": "遇到法會時動線怎麼安排？",
+        "answer": "上元、中元、下元法會依前庭分流進出。若以建築為主，挑沒有活動的早上慢走。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000008"
+      },
+      {
+        "label": "嘉義市府與地藏庵｜活動到訪地圖",
+        "url": "https://www.pr23.com.tw/download/apply/apply_202505131117_3663806297.pdf#page=5"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/jiuhua-dizang-temple.jpg",
+      "width": 1280,
+      "height": 960,
+      "credit": "Outlookxp",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E8%8F%AF%E5%B1%B1%E5%9C%B0%E8%97%8F%E5%BA%B5%E8%93%AE%E8%8A%B1%E5%AF%B6%E6%AE%BF.jpg",
+      "alt": "九華山地藏庵蓮花寶殿的多層屋簷"
+    }
+  },
+  {
+    "id": 62,
+    "slug": "lantan-backhill-trail",
+    "name": "蘭潭後山步道",
+    "focus": "先辨認山徑入口，再決定走多遠",
+    "address": "嘉義市東區蘭潭水庫東側",
+    "latitude": 23.47931,
+    "longitude": 120.48969,
+    "map": "https://www.google.com/maps?cid=5754102943209137563",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "走主線可按官方小百岳路線，從濟福宮旁找蘭潭步道登山口；北側亦可由大雅路一段、東洋蘭潭別墅對面的產道進入。地圖主條目是步道區定位，請按欲走路線選登山口。"
+      },
+      {
+        "question": "它是月影潭心旁的湖邊散步嗎？",
+        "answer": "步道在蘭潭水庫東側、嘉大蘭潭校區附近，走的是林內坡徑。湖邊短停和登山步行應分開查入口。"
+      },
+      {
+        "question": "主線大概多長？",
+        "answer": "市府資料列主線約3公里。實際距離取決於入口、折返及接駁，別把主線長度當作來回總距離。"
+      },
+      {
+        "question": "路面全程平坦嗎？",
+        "answer": "有土徑、碎石、木階及石階。雨後先判斷濕滑情況，若不適合爬階，可縮短行程或改走湖畔可通行段。"
+      },
+      {
+        "question": "怎樣回報所在位置？",
+        "answer": "官源說明沿線有附座標的橘紅色里程樁。遇到岔路先看方向及樁號，與同行者保持同一路徑。"
+      },
+      {
+        "question": "會經過哪些山頭？",
+        "answer": "資料記錄山仔頂山與紅毛埤山，後者列入小百岳。是否攻頂可依體力調整，勿因海拔不高就低估階梯與回程。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000062"
+      },
+      {
+        "label": "運動部 i運動平台｜紅毛埤山登山口",
+        "url": "https://isports.sa.gov.tw/Apps/TIS/TIS05/TIS0550M_02V1.aspx?PKNO=61"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/lantan-backhill-trail.jpg",
+      "width": 1280,
+      "height": 852,
+      "credit": "Malcolm Koo（Mk2010）",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Holland_Lake_Park%2C_Chiayi_%28Taiwan%29.jpg",
+      "alt": "2013年蘭潭後山的桃花心木林和沿坡階梯"
+    },
+    "alternateMaps": [
+      {
+        "label": "濟福宮登山起點地標",
+        "url": "https://www.google.com/maps?cid=16944206002877998601"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "slug": "song-of-the-forest",
+    "name": "森林之歌",
+    "focus": "從編織與光線看嘉義的林業意象",
+    "address": "嘉義市東區文化路與林森西路一帶",
+    "latitude": 23.48669,
+    "longitude": 120.44831,
+    "map": "https://www.google.com/maps?cid=9117972354589543370",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "從文化路與林森西路附近的地面人行動線往林業文化園區，循森林之歌標示到戶外裝置。Google 地圖用文化路定位，市府景點資料用林森西路描述。"
+      },
+      {
+        "question": "它和蘭潭的月影潭心是同一件作品嗎？",
+        "answer": "森林之歌位在市區鐵路附近，表現神木與林鐵意象。月影潭心在蘭潭湖畔，是另一處行程。"
+      },
+      {
+        "question": "作品由誰創作？",
+        "answer": "市府資料列創作者為王文志。他以故鄉阿里山的經驗和自然材料編織構成此作。"
+      },
+      {
+        "question": "站遠看和靠近看有什麼不同？",
+        "answer": "遠處可辨直立木條圍成的塔形，近處可看曲線、石材與編織紋理。以現場開放範圍決定是否靠近。"
+      },
+      {
+        "question": "哪一部分讓人想到鐵路？",
+        "answer": "外圍彎曲徑道與鐵軌的意象互相呼應。步行時可對照曲線怎樣引向作品，不跨入實際鐵道。"
+      },
+      {
+        "question": "想拍光影，適合怎麼做？",
+        "answer": "白天可選能看到編織縫隙和投影的位置。天候及照明會改變效果，不以舊照片保證特定點燈時間。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000056"
+      },
+      {
+        "label": "林業保育署｜場域開放資訊",
+        "url": "https://recreation.forest.gov.tw/Forestry/CP?typ_id=0900021"
+      },
+      {
+        "label": "林業保育署｜嘉義林業文化園區導覽圖",
+        "url": "https://recreation.forest.gov.tw/Files/Forestry/FR/DM/0900041/%E7%B6%9C%E5%90%88%E5%B0%8E%E8%A6%BD%E6%91%BA%E9%A0%81%20New%20%20%28%E4%B8%AD%E6%96%87%E7%89%88%29.pdf#page=6"
+      }
+    ],
+    "visit": "林業保育署列森林之歌為全天開放的戶外場域。步行靠近鐵路時依沿線分隔與告示通行。",
+    "photo": {
+      "path": "/images/nearby/song-of-the-forest.jpg",
+      "width": 1280,
+      "height": 960,
+      "credit": "Mearchan",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Song_of_Forest_-_Alishan_Forestry_Village%2C_Chiayi_City%28_Taiwan%29.jpg",
+      "alt": "2020年由森林之歌內部仰望圓形木構穹頂"
+    }
+  },
+  {
+    "id": 17,
+    "slug": "alishan-railway-garage-park",
+    "name": "阿里山森林鐵路車庫園區",
+    "focus": "認識列車如何在嘉義維修與保存",
+    "address": "嘉義市東區林森西路2號",
+    "latitude": 23.48631,
+    "longitude": 120.45131,
+    "map": "https://www.google.com/maps?cid=17348345739749407186",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "到林森西路2號，沿林森西路找車庫園區的遊客入口。這裡是展示園區，乘車要到各班次指定的車站，隔壁林森西路4號是製材所。"
+      },
+      {
+        "question": "車庫園區與北門驛有何不同？",
+        "answer": "北門驛是木造舊站房，車庫園區源自北門修理工場，關鍵在車輛製造、檢修和保存。"
+      },
+      {
+        "question": "車輛有哪些值得比較？",
+        "answer": "官方介紹列有蒸汽機車、柴油機車和客貨車。看當期展出時可比較動力種類和車身用途。"
+      },
+      {
+        "question": "可以登上展示車嗎？",
+        "answer": "依現場欄杆及可進入標示。車庫仍與鐵路作業相關，舊資料中的體驗描述不能當成現行許可。"
+      },
+      {
+        "question": "下雨能改成進修理廠看嗎？",
+        "answer": "工場是有作業用途的空間，不能用下雨作為進入理由。先查林鐵管理處是否提供開放展區或預約導覽。"
+      },
+      {
+        "question": "為何要查園區公告？",
+        "answer": "維修與工程會改變開放範圍。若關閉，可改看北門驛外觀，再按林鐵官方公告確認何時重排車庫。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000017"
+      },
+      {
+        "label": "林鐵管理處｜嘉義車庫園區",
+        "url": "https://afrch.forest.gov.tw/0000149"
+      }
+    ],
+    "visit": "戶外每日08:00至18:00開放。依展示步道標示走，列車調度區與整備場保留給作業。",
+    "photo": {
+      "path": "/images/nearby/alishan-railway-garage-park.jpg",
+      "width": 1280,
+      "height": 960,
+      "credit": "阿里山林業鐵路及文化資產管理處（權利人）",
+      "license": "政府網站資料開放宣告",
+      "licenseURL": "https://commons.wikimedia.org/wiki/File:Alishan_Railway_No._21_steam_locomotive_2020-10-15.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alishan_Railway_No._21_steam_locomotive_2020-10-15.jpg",
+      "alt": "嘉義車庫園區保存的21號蒸汽機車歷史照片"
+    }
+  },
+  {
+    "id": 69,
+    "slug": "chiayi-sawmill",
+    "name": "嘉義製材所",
+    "focus": "從動力室到工場追溯木材加工",
+    "address": "嘉義市東區林森西路4號",
+    "latitude": 23.48644,
+    "longitude": 120.45106,
+    "map": "https://www.google.com/maps?cid=1645590583849982005",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "林森西路4號是製材所園區位置。林鐵管理處仍公告整修暫停開放，公眾入口目前不列為可通行，請等園方公布重開動線後再安排行程。"
+      },
+      {
+        "question": "從2024年底開始的施工是否已結束？",
+        "answer": "市府資料記有2024-12-30起暫停開放與另行公告的方式。計畫入園須先查到管理單位明確重開訊息，再安排行程。"
+      },
+      {
+        "question": "製材所和車庫的工作不同在哪裡？",
+        "answer": "製材所處理下山原木，車庫負責列車檢修等工作。兩處同屬林業脈絡，造訪目的與開放查詢各自獨立。"
+      },
+      {
+        "question": "動力室為什麼重要？",
+        "answer": "鋸臺和搬運原木的設備需要較多電力，製材所曾自行供電。可用動力室理解木材工業如何機械化。"
+      },
+      {
+        "question": "兩代工廠差異在哪？",
+        "answer": "市府資料記載第一代工場用鋼筋混凝土，後遭地震破壞。第二代改用大跨距木構，適合比較材料與用途。"
+      },
+      {
+        "question": "若未開放可怎麼認識它？",
+        "answer": "先從資料圖文了解動力室、機具工場與貯木的關係，再將可公開參觀的北門驛排為林業史停留點。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000069"
+      },
+      {
+        "label": "林鐵管理處｜分期開放規劃",
+        "url": "https://afrch.forest.gov.tw/0000535"
+      },
+      {
+        "label": "林鐵管理處｜嘉義製材所暫停開放",
+        "url": "https://afrch.forest.gov.tw/0000268"
+      }
+    ],
+    "visit": "林鐵管理處仍公告園區自2024年12月30日起因工程暫停開放，開園日期另行公告。",
+    "photo": {
+      "path": "/images/nearby/chiayi-sawmill.jpg",
+      "width": 960,
+      "height": 720,
+      "credit": "Pbdragonwang",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E5%98%89%E7%BE%A9%E8%A3%BD%E6%9D%90%E6%89%80%E5%8B%95%E5%8A%9B%E5%AE%A4.JPG",
+      "alt": "嘉義製材所動力室建築外觀"
+    }
+  },
+  {
+    "id": 33,
+    "slug": "chiayi-cultural-creative-park",
+    "name": "嘉義文化創意產業園區",
+    "focus": "在嘉義舊酒廠認識製酒產業",
+    "address": "嘉義市西區中山路616號",
+    "latitude": 23.47694,
+    "longitude": 120.44006,
+    "map": "https://www.google.com/maps?cid=3210955868177858652",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "從嘉義車站前站沿中山路往616號，循園區標示步行入場。開車時另找園方標出的中山路靠光彩街停車場入口。"
+      },
+      {
+        "question": "園區以前生產什麼？",
+        "answer": "由製酒工場演變為嘉義酒廠。看舊工業建築時，可把儲存、製酒與裝瓶想成不同工序。"
+      },
+      {
+        "question": "能在哪裡理解過去生產流程？",
+        "answer": "官方記有儲酒桶、洗瓶機、輸送設備等遺存。若展示開放，可挑一段工序看，實際展出以現況為準。"
+      },
+      {
+        "question": "園區和嘉美館同一棟嗎？",
+        "answer": "文創園區前身是舊酒廠，嘉美館由原公賣局分局與倉庫改造。若有預約活動應查清楚場館名稱。"
+      },
+      {
+        "question": "想逛市集要直接去嗎？",
+        "answer": "市集和展演不一定每天舉行。先核對節目日期、活動館別及售票資訊，和一般外部參觀分開安排。"
+      },
+      {
+        "question": "可怎麼與車站一起走？",
+        "answer": "若從臺鐵抵達，可把前站建築觀察和舊酒廠作兩次停留。先查通行出口及各地點開放，留足搭車時間。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000033"
+      },
+      {
+        "label": "嘉義文化創意產業園區｜到訪與停車入口",
+        "url": "https://www.g9cip.com/transportation/"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/chiayi-cultural-creative-park.jpg",
+      "width": 1280,
+      "height": 854,
+      "credit": "Rasputinemark",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E5%98%89%E7%BE%A9%E9%85%92%E5%BB%A01.jpg",
+      "alt": "嘉義舊酒廠紅磚建築與前方廣場"
+    }
+  },
+  {
+    "id": 63,
+    "slug": "chiayi-train-station",
+    "name": "嘉義火車站",
+    "focus": "從前站立面讀嘉義的交通歷史",
+    "address": "嘉義市西區中山路528號",
+    "latitude": 23.47906,
+    "longitude": 120.44119,
+    "map": "https://www.google.com/maps?cid=13674306530019747914",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "看舊站立面或到前站大廳，走中山路528號。搭客運或由後站到站，走轉運中心側的中興路1號；前後站通行依臺鐵施工及站內動線標示。"
+      },
+      {
+        "question": "看古蹟要去哪一側？",
+        "answer": "官方介紹的歷史站舍面向中山路。從公共廣場看得到立面，過站或搭車仍以臺鐵當日導引為準。"
+      },
+      {
+        "question": "最容易辨認哪些建築細節？",
+        "answer": "可看對稱立面、簡化山牆與水平線條。站在廣場公共區遠看比在入口動線停留拍照更好。"
+      },
+      {
+        "question": "木造站和現在的站舍是哪一年？",
+        "answer": "資料記載1896年始建木站，現存站舍於1933年改建。以外觀現存材料觀察兩個時期的變化。"
+      },
+      {
+        "question": "中山路為什麼叫大通？",
+        "answer": "它從火車站通往嘉義公園，是舊市區的重要道路軸線。從站前出發可順著這條軸線理解城市發展。"
+      },
+      {
+        "question": "要拍月臺一定要先入站嗎？",
+        "answer": "在前站廣場就能拍站體外觀。搭車進月臺依臺鐵動線通行，拍照站在候車安全線內。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000063"
+      },
+      {
+        "label": "臺鐵｜嘉義站轉乘與前後站定位",
+        "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip00H/tipH41/viewTransfer/4080"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/chiayi-train-station.jpg",
+      "width": 1280,
+      "height": 960,
+      "credit": "Zu3612403",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E7%81%AB%E8%BB%8A%E7%AB%99.jpg",
+      "alt": "嘉義火車站站舍與前方廣場的歷史照片"
+    },
+    "alternateMaps": [
+      {
+        "label": "中興路後站地圖",
+        "url": "https://www.google.com/maps?cid=7177491410863655901"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "slug": "taiwan-tile-museum",
+    "name": "臺灣花磚博物館",
+    "focus": "從花磚圖樣讀臺灣老屋",
+    "address": "嘉義市西區林森西路282號",
+    "latitude": 23.48331,
+    "longitude": 120.44606,
+    "map": "https://www.google.com/maps?cid=2018172970120197506",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "在林森西路282號找花磚老街屋的臨街門口，依館方張貼的入館及排隊指示等候。"
+      },
+      {
+        "question": "花磚與陶塑有什麼不同？",
+        "answer": "花磚通常以重複圖樣裝飾門宅與牆面，交趾陶可見塑成人物或動物的立體構件。兩者可以各選一例比較。"
+      },
+      {
+        "question": "只看一小段展覽該看什麼？",
+        "answer": "挑同一面展示牆上兩款圖樣，對照邊框、配色和拼接方式，再讀標示所列的來源或年代。"
+      },
+      {
+        "question": "花磚最早用來做什麼？",
+        "answer": "觀光署資料介紹其用於老宅的裝飾。看實物時可想像同款圖樣連續排列後，如何界定門楣或壁面。"
+      },
+      {
+        "question": "買到的紀念品就是百年原磚嗎？",
+        "answer": "館藏、修復件與現代商品用途不同。若想買紀念品，向店家核對材質、來源及是否為當代製作。"
+      },
+      {
+        "question": "出發前應向館方核對哪些規則？",
+        "answer": "先確認入館時段、人數限制及拍攝規則，再選合適的時間。館內有保存品，不直接觸摸或要求搬動展件。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000065"
+      },
+      {
+        "label": "臺灣花磚博物館｜館舍地址",
+        "url": "https://www.1920t.com/pages/aboutus"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/taiwan-tile-museum.jpg",
+      "width": 1280,
+      "height": 1106,
+      "credit": "阿道",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Old_Taiwan_Tiles-01.2024-10-14.jpg",
+      "alt": "臺灣花磚博物館街屋立面"
+    }
+  },
+  {
+    "id": 22,
+    "slug": "gangping-sports-park",
+    "name": "港坪運動公園",
+    "focus": "依球場、遊戲場與輪類活動選區",
+    "address": "嘉義市西區大同路320號",
+    "latitude": 23.477,
+    "longitude": 120.42213,
+    "map": "https://www.google.com/maps?cid=15689186069996045705",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "使用西區大同路320號，從大同路側依場館及停車標示進園。體育路2號是另一處市立田徑場的門牌，請核對導航是否選到西區港坪。"
+      },
+      {
+        "question": "只想散步需要帶球具嗎？",
+        "answer": "不需要把這次停留排成正式運動。可選公共開放動線散步，避開有比賽或專用活動的場地。"
+      },
+      {
+        "question": "哪幾種球類設施可先找？",
+        "answer": "市府資料提到網球、籃球及足球等場地。先依想使用的球類確認場地開放、活動與預約情況。"
+      },
+      {
+        "question": "輪類練習和球場要分開嗎？",
+        "answer": "極限運動區設有坡面與滑行平台。有不同速度的使用者時，依分區標示活動，帶適合的防護裝備。"
+      },
+      {
+        "question": "第一次玩直排輪應怎麼選場？",
+        "answer": "先查看現場規則與平坦區域，在能自行煞停後再考慮斜坡。即使官方描述部分設計偏入門，也仍需依能力判斷。"
+      },
+      {
+        "question": "帶孩子去要注意哪裡？",
+        "answer": "市府列有兒童遊戲場。把遊戲場當目的地，別讓孩子把球場、坡道或器材搬運區當穿行捷徑。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000022"
+      },
+      {
+        "label": "全國運動場館資訊網｜港坪運動公園交通",
+        "url": "https://iplay.sports.gov.tw/gyminfo/index/16450"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/gangping-sports-park.jpg",
+      "width": 500,
+      "height": 375,
+      "credit": "Alexchris",
+      "license": "公眾領域（作者釋出）",
+      "licenseURL": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%AF%E5%9D%AA%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%E9%AB%94%E8%82%B2%E9%A4%A8.jpg",
+      "alt": "2011年港坪運動公園體育館正面"
+    }
+  },
+  {
+    "id": 48,
+    "slug": "mituo-moon-bridge",
+    "name": "彌陀映月橋",
+    "focus": "從八掌溪岸看單塔斜張橋",
+    "address": "嘉義市彌陀路一帶、八掌溪縣市交界",
+    "latitude": 23.46156,
+    "longitude": 120.46844,
+    "map": "https://www.google.com/maps?cid=17642784542889497131",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "從嘉義市出發可沿彌陀路與學府路一帶的綠映水漾公園走河岸步道，往道將圳、彌陀映月橋方向。地圖主條目落在橋上；嘉義縣側接中埔鄉和美一帶。"
+      },
+      {
+        "question": "橋跨的是哪條河？",
+        "answer": "彌陀映月橋橫跨八掌溪，位於嘉義縣市交界。請先確認自己在哪一側，不要把橋中央座標當作停車點。"
+      },
+      {
+        "question": "怎麼辨識單塔斜張結構？",
+        "answer": "在岸邊可循橋面向上看斜拉索如何集中到一座塔。想拍完整輪廓，可先在河濱可通行處找角度。"
+      },
+      {
+        "question": "橋可連到哪段散步？",
+        "answer": "市府資料列可連結黃金風鈴木步道與河濱運動公園。出發前看對岸出口與路況，再決定過橋或沿原岸折返。"
+      },
+      {
+        "question": "想賞花需要看什麼資訊？",
+        "answer": "橋梁可作為河岸定位，花況取決於季節及天候。專為風鈴木出門時，另查當期花況。"
+      },
+      {
+        "question": "大雨後可以按原路過橋嗎？",
+        "answer": "河水高漲或入口拉起封鎖線時，由彌陀路側開放步道短走原路返回，另一岸留待水位回落再走。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000048"
+      },
+      {
+        "label": "水利署｜道將圳水環境改善計畫",
+        "url": "https://www-ws.wra.gov.tw/001/Upload/oldFile/media/54266/2%E7%B6%A0%E5%9C%92%E9%81%93%E9%81%93%E5%B0%87%E5%9C%B3%E6%95%B4%E9%AB%94%E5%B7%A5%E4%BD%9C%E8%A8%88%E7%95%AB%E6%9B%B8.pdf#page=14"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/mituo-moon-bridge.jpg",
+      "width": 1280,
+      "height": 853,
+      "credit": "Pbdragonwang",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BD%8C%E9%99%80%E6%98%A0%E6%9C%88%E6%A9%8B%E5%98%89%E7%BE%A9%E7%AB%AF%E5%85%A5%E5%8F%A3.jpg",
+      "alt": "彌陀映月橋嘉義側入口與斜拉索"
+    }
+  },
+  {
+    "id": 35,
+    "slug": "jiayou-cycleway",
+    "name": "嘉油鐵馬道",
+    "focus": "從舊中油鐵道騎向北回歸線",
+    "address": "嘉義市西區世賢路四段600號",
+    "latitude": 23.46219,
+    "longitude": 120.44731,
+    "map": "https://www.google.com/maps?cid=5052524445418200403",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "起騎可選世賢路與南京東街路口的世賢路端，或從新民路465巷口接入。地圖條目定位世賢路端，到現場請走自行車道花廊入口。"
+      },
+      {
+        "question": "從哪裡開始騎？",
+        "answer": "想走完整段可從世賢路端開始，沿舊鐵道的車道依路口標示前進。只想短騎，可從新民路接入並沿原路折返。"
+      },
+      {
+        "question": "官方所列的全長涵蓋哪一段？",
+        "answer": "約3.5公里指從市區起點到水上鄉北回歸線站天文廣場。若同路折返回程，另把折返與休息計入。"
+      },
+      {
+        "question": "鐵軌是現役列車線嗎？",
+        "answer": "這條騎行線由閒置中油鐵道改造。可從綠廊看原有線形，留在自行車道及劃定通行區。"
+      },
+      {
+        "question": "途中可怎樣休息？",
+        "answer": "資料記有休憩涼亭及生態景觀。休息時把車停到不阻擋通行處，重新上路留意雙向使用者。"
+      },
+      {
+        "question": "有小孩同行要不要騎到終點？",
+        "answer": "先按過路口能力與回程體力選折返點。若要接到天文廣場，事先查入口和親子休息位置。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000035"
+      },
+      {
+        "label": "交通部台灣騎跡｜嘉油鐵馬道路線入口",
+        "url": "https://taiwanbike.tw/bikeRoute/search/22120200001000"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/jiayou-cycleway.jpg",
+      "width": 960,
+      "height": 720,
+      "credit": "Pbdragonwang",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E6%B2%B9%E9%90%B5%E9%A6%AC%E9%81%93%E4%B8%96%E8%B3%A2%E8%B7%AF%E7%AB%99.JPG",
+      "alt": "嘉油鐵馬道世賢路站起點的歷史實景"
+    }
+  },
+  {
+    "id": 11,
+    "slug": "su-zhou-lian-ancestral-hall",
+    "name": "蘇周連宗祠",
+    "focus": "在垂楊路看三姓共用的傳統宗祠",
+    "address": "嘉義市東區垂楊路326號",
+    "latitude": 23.47431,
+    "longitude": 120.45156,
+    "map": "https://www.google.com/maps?cid=10248794548814970256",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "走垂楊路326號，從臨街院門辨認宗祠。文化資產資料列有對外參觀安排，欲進院與室內時，先查宗親會當日管理及祭祀公告。"
+      },
+      {
+        "question": "怎麼從街上辨認宗祠？",
+        "answer": "從垂楊路找蘇周連宗祠門額，留意同一排建物之間退縮的院門和老屋屋脊。"
+      },
+      {
+        "question": "為什麼名稱有三個姓？",
+        "answer": "市府紀錄顯示，起初是蘇氏家廟，後來成為蘇、周、連三姓共同祭祖的宗祠，1958年改用現名。"
+      },
+      {
+        "question": "從外面可以觀察哪些建築細節？",
+        "answer": "可留意三合院的主屋和兩側護龍、前廊與門楣。若遇開放活動，再看室內木構與雕飾。"
+      },
+      {
+        "question": "平日可以自行進入嗎？",
+        "answer": "文化資產資料列有對外參觀安排。宗祠亦有祭祀活動，欲入內請先核對宗親會當日公告；拍攝祭祀前請取得同意。"
+      },
+      {
+        "question": "還能和哪個市區史蹟一起看？",
+        "answer": "可另外安排蘭井街的紅毛井，一處讀宗族與街屋歷史，一處理解早年市街取水。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000011"
+      },
+      {
+        "label": "文化資產局｜嘉義蘇周連宗祠",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/monument/20000607000002"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/su-zhou-lian-ancestral-hall.jpg",
+      "width": 1280,
+      "height": 960,
+      "credit": "Pbdragonwang",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E8%98%87%E5%91%A8%E9%80%A3%E5%AE%97%E7%A5%A0.JPG",
+      "alt": "2013年蘇周連宗祠院落和主屋外觀"
+    }
+  },
+  {
+    "id": 12,
+    "slug": "chiayi-red-hair-well",
+    "name": "紅毛井",
+    "focus": "在蘭井街辨認諸羅舊城的水井",
+    "address": "嘉義市東區蘭井街83號",
+    "latitude": 23.47781,
+    "longitude": 120.45444,
+    "map": "https://www.google.com/maps?cid=17768464963119453510",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "井址位在蘭井街83號前、靠近忠孝路口。沿人行空間找井圈和說明牌，停留在現場保護範圍之外。"
+      },
+      {
+        "question": "抵達附近後要找什麼？",
+        "answer": "水井靠近蘭井街與忠孝路口，沿蘭井街找井圈和說明牌。它的尺度接近街角設施，步行比較容易看見。"
+      },
+      {
+        "question": "紅毛井和蘭井是同一口井嗎？",
+        "answer": "蘭井和紅毛井是同一處的舊稱。文化資產資料把開鑿年代放在荷蘭時期，具體年份有不同說法。"
+      },
+      {
+        "question": "這口井以前有什麼用途？",
+        "answer": "日治初期仍有人依賴井水，直到自來水逐漸普及才失去主要供水功能。讀解說時可留意一口井如何影響舊城生活。"
+      },
+      {
+        "question": "可以取水或進到井邊拍照嗎？",
+        "answer": "沿街看井圈和告示即可。請保留人行通道，遵守現場圍設，勿取水、投擲物品或跨入保護範圍。"
+      },
+      {
+        "question": "適合和哪個景點排在一起？",
+        "answer": "可步行串聯蘭井街井址和嘉義東市場，先看井與街廓，再進市場。前往市場前另查想去的攤位營業時間。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000012"
+      },
+      {
+        "label": "文化部文化資產局｜紅毛井",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/historicalBuilding/20170929000005"
+      }
+    ],
+    "visit": "文化資產紀錄列為歷史建築。沿蘭井街找現地說明，依街角保護範圍通行。",
+    "photo": {
+      "path": "/images/nearby/chiayi-red-hair-well.jpg",
+      "width": 960,
+      "height": 1378,
+      "credit": "Pbdragonwang",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E7%B4%85%E6%AF%9B%E4%BA%95.JPG",
+      "alt": "2013年蘭井街紅毛井的圓形井圈與石刻"
+    }
+  },
+  {
+    "id": 30,
+    "slug": "chiayi-chung-cheng-park",
+    "name": "中正公園",
+    "focus": "在民權路找市中心的露天舞台",
+    "address": "嘉義市西區民權路忠義街交叉口",
+    "latitude": 23.48169,
+    "longitude": 120.44781,
+    "map": "https://www.google.com/maps?cid=2088612773159122062",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "可從民權路與忠義街交叉口一側找公園步道；Google 地圖列北榮街115號，是公園另一側。若要到露天舞台，進園後沿座席及活動標示步行。"
+      },
+      {
+        "question": "從哪個路口最容易找到公園？",
+        "answer": "市府標示民權路與忠義街交叉口。嘉義另有位於東郊的嘉義公園，導航時使用「嘉義市中正公園」全名。"
+      },
+      {
+        "question": "走進去可以辨認哪些設施？",
+        "answer": "市府介紹有露天音樂台及觀眾席。平日散步可從座席方向看開放式舞台，遇布置活動時依封圍改道。"
+      },
+      {
+        "question": "現在去一定有表演嗎？",
+        "answer": "舞台供活動使用，演出取決於當期場次。想看特定演出時先查文化局公告和主辦方公布的場地。"
+      },
+      {
+        "question": "這塊地過去做什麼用？",
+        "answer": "市府資料描述此地曾有公會堂，戰後作為中山堂及康樂區，後來才成為今日公園。可把舞台看成公共集會功能的延續。"
+      },
+      {
+        "question": "開車和步行怎麼安排？",
+        "answer": "市府列園區有地下收費停車設施，是否開放和入口看當日標示。步行可接附近中山路商圈，過路口請走號誌穿越線。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000030"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/chiayi-chung-cheng-park.jpg",
+      "width": 3820,
+      "height": 2472,
+      "credit": "Malcolm Koo（Mk2010）",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:22nd_Chiayi_City_International_Band_Festival%2C_outdoor_concert_at_the_Zhongzheng_Park_%28Taiwan%29.jpg",
+      "alt": "2013年嘉義市國際管樂節在中正公園露天舞台的演出"
+    }
+  },
+  {
+    "id": 31,
+    "slug": "chiayi-central-fountain",
+    "name": "中央噴水池",
+    "focus": "從人行道認出中山路圓環和棒球地標",
+    "address": "嘉義市西區中山路中段圓環",
+    "latitude": 23.47994,
+    "longitude": 120.44969,
+    "map": "https://www.google.com/maps?cid=6121213710833407856",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "在中山路與文化路交會的圓環外側人行道看噴水池及銅像。要換角度時用有號誌的穿越線，無需進入圓環車道。"
+      },
+      {
+        "question": "站在哪裡看圓環最方便？",
+        "answer": "可以在中山路一帶的人行道稍停，從對街看圓環和銅像。想換角度請走設有號誌的行人穿越線。"
+      },
+      {
+        "question": "圓環上的棒球人物是誰？",
+        "answer": "圓環照片所見是嘉農棒球隊投手吳明捷的銅像。想看球隊場域，可另外安排嘉義公園一帶的棒球行程。"
+      },
+      {
+        "question": "可以特意等噴水表演嗎？",
+        "answer": "市府景點紀錄提到早期噴泉有不同水形。現場水景能否運轉視維護或當日安排，規劃行程時可先以街景和銅像為主。"
+      },
+      {
+        "question": "和文化路夜市可以怎麼分開走？",
+        "answer": "白天可從中山路側認出圓環及雕像，傍晚再沿文化路選攤位。約人可約在指定街口的人行道，避免站到圓環車道。"
+      },
+      {
+        "question": "想拍市中心夜景，該注意什麼？",
+        "answer": "在固定的人行道位置拍攝圓環車流與雕像，三腳架留在不妨礙通行處。上下班時段留意轉彎車輛。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000031"
+      },
+      {
+        "label": "政府 iTaiwan 公開資料｜中央噴水池圓環路側位置",
+        "url": "https://itaiwan.gov.tw/ITaiwanHotspotQuery/ConditionalQuery?Area=&City=%E5%98%89%E7%BE%A9%E5%B8%82&KeyWord=&Ministry=&Type=1&page=4"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/chiayi-central-fountain.jpg",
+      "width": 960,
+      "height": 1440,
+      "credit": "Malcolm Koo（Mk2010）",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:A_statue_of_former_Kano_pitcher_Wu_Ming-chieh_at_the_Central_Fountain_of_Chiayi_City_%28Taiwan%29.jpg",
+      "alt": "2014年嘉義市中央噴水池的吳明捷銅像與圓環街景"
+    }
+  },
+  {
+    "id": 41,
+    "slug": "chiayi-water-meter-house",
+    "name": "水源地水錶室",
+    "focus": "在民權路旁看早期給水工程留下的小屋",
+    "address": "嘉義市東區民權路旁（嘉義農業試驗分所對面）",
+    "latitude": 23.48406,
+    "longitude": 120.47081,
+    "map": "https://www.google.com/maps?cid=15644396818740052951",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "由民權路找農業試驗分所對面的獨立小屋及鐵門。Google 地圖顯示民權路2號，文化資產資料以道路旁定位；2號也是農試分所登錄地址。從路側觀察；文化資產資料列室內未開放參觀。"
+      },
+      {
+        "question": "水錶室以前記錄什麼？",
+        "answer": "小屋曾容納量水器，服務嘉義早期水道的流量記錄。文化資產資料可查到留存設備與給水設施背景。"
+      },
+      {
+        "question": "外觀有哪些容易認出的部位？",
+        "answer": "先看入口上方的山牆和兩側柱式。側牆的窗框與窗上拱形裝飾可對照文化資產資料，從允許通行的一側觀看。"
+      },
+      {
+        "question": "能進屋看設備嗎？",
+        "answer": "文化資產資料列室內未開放參觀。從民權路側看外觀，量水器及室內配置可查文化資產資料。"
+      },
+      {
+        "question": "它和蘭潭是同一個參觀入口嗎？",
+        "answer": "小屋在民權路、農業試驗場一帶，另有自己的街邊定位。走蘭潭水庫或月影潭心需依其各自道路和入口前往。"
+      },
+      {
+        "question": "想把給水史串成一個短行程怎麼排？",
+        "answer": "先在蘭井街看早年市街用井，再來理解水道如何量測水量。兩處相隔不同街區，先用地圖估算移動時間。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000041"
+      },
+      {
+        "label": "國家文化記憶庫｜水源地水錶室",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=20020806000002&indexCode=BOCH_CountryCulture_12"
+      },
+      {
+        "label": "文化資產局｜對街農業試驗分所門牌",
+        "url": "https://nchdb.boch.gov.tw/assets/overview/historicalBuilding/20020806000003"
+      }
+    ],
+    "visit": "文化資產資料列室內未開放。由民權路的人行空間觀察建築外觀。",
+    "photo": {
+      "path": "/images/nearby/chiayi-water-meter-house.jpg",
+      "width": 1280,
+      "height": 960,
+      "credit": "Pbdragonwang",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E6%B0%B4%E6%BA%90%E5%9C%B0%E6%B0%B4%E9%8C%B6%E5%AE%A4.JPG",
+      "alt": "2013年水源地水錶室的入口立面"
+    }
+  },
+  {
+    "id": 55,
+    "slug": "chiayi-228-memorial-park",
+    "name": "嘉義市二二八紀念公園",
+    "focus": "沿大雅路走進二二八紀念公園",
+    "address": "嘉義市東區大雅路二段695號",
+    "latitude": 23.47631,
+    "longitude": 120.46244,
+    "map": "https://www.google.com/maps?cid=7920588688800585007",
+    "faqs": [
+      {
+        "question": "從哪裡到訪？",
+        "answer": "以大雅路二段695號定位，從大雅路與啟明路交會處一帶依園區步道指標往紀念碑。地圖條目是大雅路上的公園，附近另有公園及其他二二八紀念設施。"
+      },
+      {
+        "question": "和嘉義公園入口如何區分？",
+        "answer": "以大雅路二段695號和二二八紀念設施定位。嘉義公園的園區入口另查，安排步行時各自保留一個地圖點。"
+      },
+      {
+        "question": "這座紀念公園何時啟用？",
+        "answer": "市府資料列1996年2月28日落成啟用，距1947年二二八事件49年。可先看碑文，再回顧嘉義在事件中的歷史。"
+      },
+      {
+        "question": "園內怎麼參觀比較合適？",
+        "answer": "可沿可通行路線走到紀念碑與廣場，留時間閱讀說明。遇獻花、追思或團體導覽時，保持安靜並讓出通道。"
+      },
+      {
+        "question": "可以用自行車直接進入碑前廣場嗎？",
+        "answer": "大雅路可規劃自行車移動，抵達後請依公園現場單車標示，若往碑前徒步，將車停在允許的區域。"
+      },
+      {
+        "question": "什麼時候適合閱讀碑文？",
+        "answer": "白天較易辨識文字和動線。若專程參加二月底追思活動，先查市府公告的集合位置、時間與道路管制。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "觀光署開放資料｜嘉義市政府景點紀錄",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376600000a_000055"
+      },
+      {
+        "label": "二二八事件紀念基金會｜大雅路紀念公園",
+        "url": "https://www.228.org.tw/en/monument"
+      }
+    ],
+    "visit": "",
+    "photo": {
+      "path": "/images/nearby/chiayi-228-memorial-park.jpg",
+      "width": 1280,
+      "height": 761,
+      "credit": "Malcolm Koo（Mk2010）",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:228_Memorial_Park%2C_Chiayi_City_%28Taiwan%29.jpg",
+      "alt": "2015年嘉義市二二八紀念公園與紀念碑全景"
+    }
+  }
+]
