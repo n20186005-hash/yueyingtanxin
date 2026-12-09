@@ -35,3 +35,10 @@
 - 來源：https://commons.wikimedia.org/wiki/File:Chiayi_Park_20240328.jpg
 - 授權：CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/
 - 本地為 Commons 提供的縮小 JPEG；頁面保留近圖署名及來源、授權連結。原七張照片及其署名保持原狀。
+
+## 新增草稿：北門驛（2026-12-08 核對）
+
+- `beimen-old-station-2013.jpg`：北門舊驛木造窗戶與局部內景，Mk2010攝影，2013-05-05。
+- 來源：https://commons.wikimedia.org/wiki/File:Peimen_Station,_Chiayi_City_(Taiwan).jpg
+- CC BY-SA 3.0：https://creativecommons.org/licenses/by-sa/3.0/
+- 使用Commons提供的960×609縮小JPEG，未裁切、未改色；近圖保留作者、來源及授權。歷史照片不作目前營業或月臺使用的證明。
