@@ -141,14 +141,14 @@ const gallery = [
   <section id="weather" class="site-shell py-24 md:py-32 weather-section" aria-labelledby="weather-title">
     <div class="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
       <div>
-        <div class="eyebrow">即時天氣</div>
+        <div class="eyebrow">天氣預報</div>
         <h2 id="weather-title" class="section-title">出門前，先看蘭潭天色</h2>
       </div>
-      <p class="section-copy lg:justify-self-end">天氣直接影響湖面光影與夜間舒適度。下方為蘭潭月影潭心所在地的即時氣溫、降水機率與未來一週趨勢，幫你判斷要不要帶傘、要不要多帶一件外套。</p>
+      <p class="section-copy lg:justify-self-end">傍晚到蘭潭散步，出發前先看看降雨機率和入夜後的氣溫。前往中央氣象署鄉鎮預報，在「地點切換」選擇「嘉義市」的「東區」。</p>
     </div>
 
-    <div id="weatherWidget" class="weather-widget" aria-live="polite">
-      <div class="weather-loading">天氣資料讀取中…</div>
+    <div class="weather-widget">
+      <a class="secondary-button no-underline" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html" target="_blank" rel="noopener noreferrer">開啟中央氣象署鄉鎮預報 <span aria-hidden="true">↗</span></a>
     </div>
   </section>
 
@@ -447,7 +447,7 @@ const gallery = [
           </tr>
         </tbody>
       </table>
-      <p class="season-note">氣候概況參考嘉義地區長期氣候資料（多年平均），僅供行程規劃；即時天氣請見上方即時天氣模組，極端天氣以官方警戒為準。</p>
+      <p class="season-note">氣候概況參考嘉義地區長期氣候資料（多年平均），僅供行程規劃；最新預報請見上方中央氣象署連結，極端天氣以官方警戒為準。</p>
     </div>
   </section>
 
@@ -767,5 +767,4 @@ const gallery = [
   </section>
 
   <script src="../scripts/site.ts"></script>
-  <script src="../scripts/weather.ts"></script>
 </Layout>
